@@ -6,5 +6,5 @@ El objetivo de esta wiki es que sea una herramienta de documentación y estructu
 Estas son algunas de las secciones principales de la wiki.
 
 
-...Simulador.
-...Instalación.
+⋅⋅⋅Simulador.
+⋅⋅⋅Instalación.
