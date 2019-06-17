@@ -8,12 +8,12 @@ Tractor Corta Cesped Poulan Pro Motor B&s 19.5hp 46
 Poulan Pro USA [Aquí](https://vehiculo.mercadolibre.com.ar/MLA-787210666-tractor-todas-las-marcas-envio-gratis-contado-efectivo-_JM)
 
 
-Tractor Automatico Huqsvarna [Aquí](https://articulo.mercadolibre.com.ar/MLA-784826746-tractor-automatico-huqsvarna-_JM)
+Tractor Automático Huqsvarna [Aquí](https://articulo.mercadolibre.com.ar/MLA-784826746-tractor-automatico-huqsvarna-_JM)
 
 
 ## Dirección.
 
-Cremayera cobalt. [Aquí](https://articulo.mercadolibre.com.ar/MLA-755988152-cremallera-hidraulica-chevrolet-cobalt-original-_JM?quantity=1)
+Cremallera Cobalt. [Aquí](https://articulo.mercadolibre.com.ar/MLA-755988152-cremallera-hidraulica-chevrolet-cobalt-original-_JM?quantity=1)
 
 Motor bomba eléctrica Kanggo. [Aquí](https://articulo.mercadolibre.com.ar/MLA-659963728-motor-bomba-direccion-electro-hidraulica-kangoo-dp-_JM?quantity=1#is_advertising=true&ad_domain=VQCATCORE_LST&ad_position=8&ad_click_id=MGZjOTlkMzktOTYxNy00MGU4LTk2Y2ItYWI0Nzg4MWNmMTBl)
 
