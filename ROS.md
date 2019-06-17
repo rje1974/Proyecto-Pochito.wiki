@@ -27,4 +27,21 @@ que nos da lo siguiente:
 
 
 
-que nos falta crear los "entornos" y para eso hacemos..
+Como instalamos en ubuntu 16.04 (kinetic), tenemos que configurar el entorno y para eso ejecutamos:
+
+source /opt/ros/kinetic/setup.bash
+
+
+Ahora nos falta crear el espacio de trabajo y para esto ejecutamos los siguientes comandos.
+mkdir -p ~/catkin_ws/src
+$ mkdir -p ~/catkin_ws/src
+$ cd ~/catkin_ws/
+$ catkin_make
+
+pero esto me arrojo un error, que gracias a stack con un simple:
+$ pip install catkin_pkg
+se solucionó y entonces nuevamente:
+$ catkin_make
+y "ando", pero ya que estamos le clavamos un:
+$ pip install --upgrade pip
+y dejamos todo a cero.
