@@ -1,6 +1,4 @@
 
-## Configuración.
-
 Lo primero que vemos es como ver en un "entorno de situación" mediante:
 
 ```
