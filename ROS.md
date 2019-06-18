@@ -42,6 +42,14 @@ pero esto me arrojo un error, que gracias a stack con un simple:
 $ pip install catkin_pkg
 se solucionó y entonces nuevamente:
 $ catkin_make
-y "ando", pero ya que estamos le clavamos un:
+y se corrigio el error.. Despues hacemos un
+$ source devel/setup.bash
+y confirmamos con un
+$ echo $ROS_PACKAGE_PATH
+que nos deberia dar algo parecido a esto..
+/home/rje1974/catkin_ws/src:/opt/ros/kinetic/share
+
+
+, pero ya que estamos le clavamos un:
 $ pip install --upgrade pip
 y dejamos todo a cero.
