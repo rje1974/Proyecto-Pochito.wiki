@@ -6,12 +6,16 @@ Arrancamos con una laptop dell con ubuntu 16.04 y lo común.
 Personalmente soy limitado así que seguramente hay herramientas mejores que las que voy a usar para resolver alguno de lo problemas y que tampoco son tantos.
 
 Comenzamos descargando [rosme](https://github.com/linorobot/rosme) que es un script que permite la instalación de forma automática de todos los paquetenes necesarios
-para el correcto funcionamiento de ROS. Yo particularmente clone el archivo desde el atom, el cual
-me lo instalo en la carpeta que tengo de github dentro de mi directorio personal.
+para el correcto funcionamiento de ROS.
+
+![Página de descarga de rosme](https://lh3.googleusercontent.com/H7KO5ZNImdEcd2Gnci6n-vgQTuvB4RnEqiEfwYLGzhRDP7qR7FqffcKqYXidaPRReWIWWPbzw-h8fKjjU5pjYhxoPv6ABdOEWXcArVe8hWmUlhz_TjNW9Zosg-mjcHchbHmfOcSHxo7SblaTXeaihoUJPNqsXyiDSybbpaT62mvukquMrUGfiNUZDF6fAsmwr9X-OXamTJqYMM2zTvd83Cz2ONpRce40ioHO2YMS8UoR8rBkx2IjgTZMLcGsG2P6uHSb_vN0QYpoLwTTsb5vCQ_hqD3xrMlH8lgFwlY4chCIlczxtWdHmwofJNbQNg24k-LENGZr2_uLVo2ilm3n6ppX6IgGc13-dw-hyIZPiDcRRiWh_sZykK5UxldTSGF-htGqnkbV-IgMe4TTGcbjwA92DbWuDgt4SPG5MZ_URYBYOG7CuEzBawPrZWOBxxBFuQgzyS185krQesZmSAIEvLLGMKS0b7ueZ00QFP91Ccq7Vyr-rVt7nbc0HpgsQD9fDfyIgVZagOpwWunHQMH5_XC_Rf4Q9BKXPN6wLiWbcAq19s7kUZfcMdJFwavDy-DOTrH8BzDFpglV1FC0MsqcL6o_-gcYkpHsX0j51Wa-pn_uRkciqPvys1T5H_NJYNDlbW3yStgqOuljU0L-2DSZ0pQm5Qe0qvQI=w713-h625-no)
+
+Yo particularmente clone el archivo desde el atom, el cual
+me lo instalo en la carpeta que tengo de github dentro de mi directorio personal. Posteriormente deberemos abrir la consola y en el directorio donde queremos que quede instalado ejecutar:
 
 ```
 $ ./install
 ```
 
-De ahí vamos a culturizarnos y aprender algo de ROS desde los tutoriales en
-http://wiki.ros.org/ROS/Tutorials/ donde nos invitan a configurar el entorno  entonces damos por terminada la instalación..
+Y eso es todo lo que corresponde a la instalacion propiamente dicha. De ahí vamos a culturizarnos y aprender algo de ROS desde los tutoriales en
+http://wiki.ros.org/ROS/Tutorials/ donde estan los siguientes pasos para configurar el entorno  entonces damos por terminada la instalación..
