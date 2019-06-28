@@ -12,3 +12,5 @@ Estas son algunas de las secciones principales de la wiki.
   * [Instalación](https://github.com/rje1974/ros_lawn_tractor/wiki/Instalacion).
   * [Configuracion](https://github.com/rje1974/ros_lawn_tractor/wiki/Configuracion)
   * [Simulador](https://github.com/rje1974/ros_lawn_tractor/wiki/Simulador).
+
+Para mas información...
