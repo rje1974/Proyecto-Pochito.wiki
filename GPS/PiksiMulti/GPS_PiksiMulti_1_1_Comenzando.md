@@ -3,7 +3,8 @@ Cada paso de esta guía puede ser encontrado individualmente detallado en nuestr
 Para el final de esta guia, usted sera capaz de adquirir la corrección RTK necesaria usando dos receptores Piksi Multi. La ejecución de los pasos en esta guía deberían tomarle dos horas en total y los ultimos dos pasos deben de ser ejecutados en exterior.
 
 Contenidos:
-1 - [Instalando la "Swift Console"]()
+
+1 - [Instalando "Swift Console"]()
 
 2 - [Instalando los controladores del adaptador USB a Serial.]()
 
