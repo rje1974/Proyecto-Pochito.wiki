@@ -1,4 +1,3 @@
-Esto es una traducción de esta guía. Bienvenido a nuestra guia del receptor Swift Navigation Piksi® Multi RTK GNSS ! Esta guia tiene como destinatario los usuarios nuevos de Piksi Multi y como objeto proveer un panorama general de como instalar el software, conectarse y configurar Piksi Multi y adquirir soluciones de posicionamiento y correción.
 
 Cada paso de esta guía puede ser encontrado individualmente detallado en nuestra base de conocimientos dentro del portal de soporte de Swift Navigation. Siga el orden en el que se desarrollan los contenidos descriptos abajo. Usted prodra encontra util guardar copias de estos documentos utilizando la vista de impresion y la descarga en formato PDF localizada en la parte superior de cada documento, recuerde que posiblemente necesite estos en el medio del campo y no cuente con conectividad.
 
