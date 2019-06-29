@@ -1,6 +1,6 @@
 Cada paso de esta guía puede ser encontrado individualmente detallado en nuestra base de conocimientos dentro del portal de soporte de Swift Navigation. Siga el orden en el que se desarrollan los contenidos descriptos abajo. Usted prodra encontra util guardar copias de estos documentos utilizando la vista de impresion y la descarga en formato PDF localizada en la parte superior de cada documento, recuerde que posiblemente necesite estos en el medio del campo y no cuente con conectividad.
 
-Para el final de esta guia, usted sera capaz de adquirir la corrección RTK necesaria usando dos receptores Piksi Multi. La ejecución de los pasos en esta guía deberían tomarle dos horas en total y los ultimos dos pasos deben de ser ejecutados en exterior.
+Al finalizar de esta guia, Usted será capaz de adquirir la corrección RTK necesaria mediante el uso de dos receptores Piksi Multi. La ejecución de los pasos en esta guía deberían tomarle dos horas en total y los últimos dos pasos deben de ser realizados a campo.
 
 Contenidos:
 
