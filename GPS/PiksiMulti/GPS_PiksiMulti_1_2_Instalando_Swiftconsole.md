@@ -6,6 +6,8 @@ Swift Console es un programa de interfaz gráfica de usuario (GUI) que se ejecut
 
 #### Windows
 
+![Opciones de descarga](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/opcionesdedescargaconsolaswift.png)
+
 Descargue e instale el instalador de Swift Console para Windows desde: https://swiftnav.com/latest/swift-console y una vez completada la descarga, ejecute el instalador.
 
 Después de que se inicie el instalador, puede elegir una ubicación para instalar. Por defecto, esta ubicación es:
@@ -44,8 +46,10 @@ $ cd swift_console_v2.3.17_linux
 ```
 $ ./console
 ```
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 
-![HOE](./site/photo/funcionalaconsolaswift.png)
+
+![HOE](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/funcionalaconsolaswift.png)
 
 El binario proporcionado debería funcionar en la mayoría de las distribuciones de Linux de 64 bits y se ha probado en Ubuntu 14.04 LTS y Ubuntu 16.06. Si está ejecutando una distribución de Linux diferente, o si desea ejecutar la Consola Swift desde el origen, siga las instrucciones en el archivo readme.rst en el repositorio de las Herramientas Piksi de Swift: https://github.com/swift-nav/piksi_tools
+
+A continuación continuamos con la [instalacion de los drivers USB A Serial](GPS/PiksiMulti/GPS_PiksiMulti_2_Instalando_Drivers_USBaSERIAL.md)
