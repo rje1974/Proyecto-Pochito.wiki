@@ -16,5 +16,5 @@ Estas son algunas de las secciones principales de la wiki.
   * GPS RTK Piksi Multi.
     *
 
-    
+
 Para mas información...
