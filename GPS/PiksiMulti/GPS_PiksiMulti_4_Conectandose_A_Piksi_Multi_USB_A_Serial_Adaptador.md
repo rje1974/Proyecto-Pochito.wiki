@@ -27,7 +27,7 @@ Asegúrese de que el módulo Piksi Multi GNSS esté conectado a la placa de eval
 * Seleccione el puerto serie del menú desplegable
 * Seleccione la velocidad en baudios de la conexión (por defecto: 115200)
 * Seleccione Control de flujo (el valor predeterminado es Ninguno) y haga clic en Aceptar
-IMAGE
+![Imagén](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/pasted%20image%200.png)
 
 Una vez que el Piksi está conectado y el "Swift Console" se está ejecutando, verifique que los datos estén fluyendo correctamente al verificar el indicador de estado ubicado en la esquina inferior derecha de la Consola. Si este indicador es azul fijo, entonces las comunicaciones funcionan como se espera.
 
