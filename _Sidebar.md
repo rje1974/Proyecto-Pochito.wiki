@@ -6,8 +6,10 @@
   * [Instalacion.](./Instalacion)
   * [Configuracion.](./Configuracion)
 * [GPS.](./GPS/GPS.md)
-  * [Comenzando con Piksi Multi.](GPS/PiksiMulti/GPS_PiksiMulti_Comenzando.md)
-  * [Alimentando PiksiMulti.](./Alimentando_PiksiMulti)
+  * [Comenzando con Piksi Multi.](GPS/PiksiMulti/GPS_PiksiMulti_1_1_Comenzando.md)
+  * [Instalando Swiftconsole.](GPS/PiksiMulti/GPS_PiksiMulti_1_2_Instalando_Swiftconsole.md)
+  * [Instalando Drivers USB a SERIAL](GPS/PiksiMulti/GPS_PiksiMulti_2_Instalando_Drivers_USBaSERIAL.md)
+  * [Alimentando PiksiMulti.](./GPS/PiksiMulti/GPS_PiksiMulti_3_Alimentando_PiksiMulti.md)
 * Electromecánica.
   * [Controlador del motor de dirección.](./Controlador-del-motor-de-dirección)
   * [Hardware.](./Hardware)
