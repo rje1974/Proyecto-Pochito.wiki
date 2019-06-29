@@ -34,7 +34,7 @@ A continuación, deberá ajustar los permisos en el dispositivo serie para que s
 $ cd swift_console_v2.3.17_linux
 ```
 ```
-sudo ./configure_udev_rules.sh
+$ sudo ./configure_udev_rules.sh
 ```
 Por último, cierre la sesión y vuelva a iniciarla como usuario para que el nuevo grupo "plugdev" de su usuario tenga efecto. Cuando su usuario tenga acceso de escritura al puerto serie, debería poder ejecutar la consola ejecutable desde el directorio.
 
@@ -44,4 +44,8 @@ $ cd swift_console_v2.3.17_linux
 ```
 $ ./console
 ```
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
+![HOE](./site/photo/funcionalaconsolaswift.png)
+
 El binario proporcionado debería funcionar en la mayoría de las distribuciones de Linux de 64 bits y se ha probado en Ubuntu 14.04 LTS y Ubuntu 16.06. Si está ejecutando una distribución de Linux diferente, o si desea ejecutar la Consola Swift desde el origen, siga las instrucciones en el archivo readme.rst en el repositorio de las Herramientas Piksi de Swift: https://github.com/swift-nav/piksi_tools
