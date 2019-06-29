@@ -31,5 +31,12 @@ Asegúrese de que el módulo Piksi Multi GNSS esté conectado a la placa de eval
 
 Una vez que el Piksi está conectado y el "Swift Console" se está ejecutando, verifique que los datos estén fluyendo correctamente al verificar el indicador de estado ubicado en la esquina inferior derecha de la Consola. Si este indicador es azul fijo, entonces las comunicaciones funcionan como se espera.
 
-IMAGEN
-IMAGEN
+
+
+![Conectividad Azul](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/status_blue.png)
+![Conectividad Gris](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/status_gray.png)
+
+
+##### Diagrama de Cableado
+
+![Cableado](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/piksi_multi_gsg_serial_to_usb.png)
