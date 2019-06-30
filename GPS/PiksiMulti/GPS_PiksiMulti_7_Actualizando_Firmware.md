@@ -1,5 +1,5 @@
 #### Descripción general
-
+![ALERTA](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/Selecci%C3%B3n_029.png)
 Swift Navigation ofrece nuevas funciones y mejoras de rendimiento para Piksi® Multi a través de las actualizaciones de firmware del dispositivo. Si su versión de firmware Piksi Multi no es la más reciente, actualícela para obtener las funciones más recientes de Swift. Este artículo detalla el proceso para actualizar el firmware en su dispositivo.
 
 #### Prerrequisitos
@@ -12,31 +12,31 @@ Swift Navigation ofrece nuevas funciones y mejoras de rendimiento para Piksi® M
 Con Piksi Multi conectado a través del adaptador USB a RS-232 (ver más arriba) y ejecutando la última consola Swift:
 1. Conecte la unidad USB (incluida en el kit de evaluación) a su computadora y asegúrese de que esté vacía.
 2. Haga clic en la pestaña Actualización de firmware en la Consola Swift
-![Consola0]()
+![Consola0](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%200.png)
 3. Use el ícono de la carpeta (A) para seleccionar la ruta a la unidad USB o escríbala manualmente.
 4. Haga clic en el botón Descargar firmware más reciente (B) para descargar el archivo de firmware más reciente en la unidad USB
   * El último firmware también está disponible en la sección de descargas del sitio de soporte.
-  ![Consola1]()
+  ![Consola1](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%201.png)
 5. Expulsa la unidad USB de tu computadora.
 6. Conecte la unidad USB al puerto de host USB en la placa de evaluación.
 7. Presione el botón Restablecer (RST) en la placa de evaluación
 Piksi Multi se reiniciará y los siguientes mensajes deberían verse en la Consola.
-![Consola2]()
+![Consola2](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%202.png)
 8. Después de unos 3 minutos, una vez completada la actualización, se le solicitará que extraiga la unidad USB de la placa de evaluación Piksi y reinicie su Piksi.
-![Consola3]()
+![Consola3](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%203.png)
 
 ##### Actualización del firmware a través de Serial o Ethernet utilizando la Swift Console.
 Alternativamente, también puede usar la consola Swift para actualizar su firmware a través de serie o Ethernet. Al usar la comunicación en serie a través de UART, este proceso puede ser muy largo, por lo que recomendamos usar USB o Ethernet en su lugar.
 Conectado a la Piksi Multi, utilizando la última consola:
-1. Haga clic en la pestaña Actualización de firmware en Swift Console. ![Consola4]()
+1. Haga clic en la pestaña Actualización de firmware en Swift Console. ![Consola4](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%204.png)
 2. Haga clic en el icono de la carpeta (A) para seleccionar dónde descargar el firmware.
 3. Haga clic en la barra Descargar firmware más reciente (B)
   * El último firmware también está disponible en la sección de descargas del sitio de soporte.
 4. Verifique la ruta del archivo descargado (C). Si descargó el firmware directamente desde el sitio web, puede omitir (A) y (B) y elegir directamente el archivo utilizando el campo Archivo local y el botón asociado.
 5. Haga clic en el botón Actualizar FW (D).
-![Consola5]()
-![Consola6]()
-![Consola7]()
+![Consola5](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%205.png)
+![Consola6](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%206.png)
+![Consola7](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/wiki/GPS/Piksi/GPS_PiksiMulti_7_Actualizando_Firmware/pasted%20image%207.png)
 6. Siga el progreso del proceso de actualización como se describe anteriormente. Obtendrá una "actualización completada con éxito. Mensaje de reinicio de Piksi ... "cuando el proceso haya terminado. Espere a que el Piksi se reinicie y vuelva a conectarse para verificar la versión del firmware.
 
 ##### Actualización de firmware a través de serie o Ethernet (Avanzado)
