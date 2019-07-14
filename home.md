@@ -6,8 +6,8 @@ Hola, bienvenidos a la wiki del proyecto ROS Agricultura Argentina. Este proyect
 Si bien la mayoría de la documentación esta en proceso, le recomendamos leer los siguientes puntos en orden:
 
 1. [Objetivos](https://github.com/rje1974/ros_lawn_tractor/wiki/Objetivos).
-2. [Hoja de ruta](https://github.com/rje1974/ros_lawn_tractor/wiki/HojaDeRuta.md).
-3. [Proceso](https://github.com/rje1974/ros_lawn_tractor/wiki/Proceso.md).
+2. [Hoja de ruta](https://github.com/rje1974/ros_lawn_tractor/wiki/HojaDeRuta).
+3. [Proceso](https://github.com/rje1974/ros_lawn_tractor/wiki/Proceso).
 
 
 
