@@ -5,7 +5,7 @@ Hola, bienvenidos a la wiki del proyecto ROS Agricultura Argentina. Este proyect
 
 Si bien la mayoría de la documentación esta en proceso, le recomendamos leer los siguientes puntos en orden:
 
-1. [Objetivos](Objetivos.md).
+1. [Objetivos](./Objetivos.md).
 2. [Hoja de ruta](HojaDeRuta.md).
 3. [Proceso](Proceso.md).
 
