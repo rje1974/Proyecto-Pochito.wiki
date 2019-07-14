@@ -1,10 +1,5 @@
-Este es el plan de trabajo que tenemos a hoy para el proyecto. Estamos medios jugados con el tiempo y seguro va a tener cambio. Le sugerimos estar actualizado por algunos de los canales de comunicación, para tener la ultima versión y también PREGUNTAR es una excelente forma de ayudarnos.
+Esta es la hoja de ruta del proyecto y la primera versión es del 14 de julio de 2019. Estamos medios jugados con el tiempo y seguro va a tener cambio. Le sugerimos estar actualizado por algunos de los [canales de comunicación](CanalesDeComunicacion), para tener la ultima versión y también PREGUNTAR es una excelente forma de ayudarnos.
 
-Le recomendamos leer
-
-Estas son algunas de las secciones principales de la wiki.
-
-* [Antecedentes](https://github.com/rje1974/ros_lawn_tractor/wiki/Antecedentes).
 * Herramientas.
 * Proceso.
   * ROS.
@@ -14,5 +9,4 @@ Estas son algunas de las secciones principales de la wiki.
   * GPS RTK Piksi Multi.
     *
 
-
-Para mas información...
+[Inicio WIKI](home) < Anterior --- Siguiente > [Hoja de Ruta](HojaDeRuta)
