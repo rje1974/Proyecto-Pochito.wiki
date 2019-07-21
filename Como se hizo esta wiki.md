@@ -16,7 +16,7 @@ A diferencia del clonado convencional del repositorio, el enlace para este repos
 
 
 #### Menu lateral.
-En la medida que las paginas de la documentacion fueron aumentando, se fue armando un desorden barbaro en la barra lateral. Personalmente me gustan mucho la barras ordenadas, asi que trate de mejorar ese aspecto visual de la wiki. Me resultaba importante que de esta forma se pudieran agrupar los contenidos. Para esto utilice el paquete [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar).
+En la medida que las paginas de la documentación fueron aumentando, se fue armando un desorden bárbaro en la barra lateral. Personalmente me gustan mucho la barras ordenadas, así que trate de mejorar ese aspecto visual de la wiki. Me resultaba importante que de esta forma se pudieran agrupar los contenidos. Para esto utilice el paquete [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar).
 
 #### Instalación.
 Desde consola ejecutamos:
