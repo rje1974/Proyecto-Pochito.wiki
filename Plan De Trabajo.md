@@ -24,17 +24,21 @@ El plan de trabajo  en versión detallada y de seguimiento, version corta esta [
   - [ ] Creación de QRs que linkean todo.
 - [ ] Imagen.
   - [ ] Logo.
-  - [ ] Branding.
-  - [ ] Disfucion.
-- [ ] Acopiar los materiales.
-  - [ ] Armar lista de Maeriales.
-  - [ ] Armar lista de Maeriales.
-  - [x] Preparar alertas de faltantes de electrónica. Un correo pre datado para Matt.
-- [ ] Probar los materiales.
-- [ ] Reproducir el proceso en modo prueba.
-- [ ] Ejecutar el proyecto.
-- [ ] Documentar la ejecución del proceso.
-- [ ] Analizar lo sucedido.
+  - [ ] [Branding](https://es.wikipedia.org/wiki/Branding).
+  - [ ] Difusión.
+- [ ] Materiales.
+  - [ ] Armar lista de materiales.
+  - [ ] Obtener elementos en la lista de materiales.
+  - [ ] Preparar alertas por faltantes de electrónica. Un correo pre datado para Matt.
+  - [ ] Probar los materiales.
+- [ ] Modo prueba.
+  - [ ] Ejecutar el proyecto.
+  - [ ] Documentar la ejecución del proceso.
+  - [ ] Analizar lo sucedido.
+- [ ] Modo desarrollo.
+  - [ ] Ejecutar el proyecto.
+  - [ ] Documentar la ejecución del proceso.
+  - [ ] Analizar lo sucedido.
+- [ ] Análisis del trabajo.
+- [ ] Informe final
 - [ ] Evaluar los pasos a seguir.
-
-Si Usted quiere ver algo mas detallado, lo puede ver aquí.
