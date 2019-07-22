@@ -9,43 +9,52 @@
   3. - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
 3. - [ ] Pruebas de manejo y navegación.
   1. - [ ] Prueba de manejo usando gamepad (xbox360 ?) en Stage.
-  2. - [ ] Prueba de navegacion usando rviz y puntos GPS		Incompleto		Steps 1-4.3 can be tested in a single download with docker container https://github.com/ros-agriculture/ros_lawn_tractor
+  2. - [ ] Prueba de navegación usando rviz y puntos GPS		Incompleto		Steps 1-4.3 can be tested in a single download with docker container https://github.com/ros-agriculture/ros_lawn_tractor
 4. - [ ] RPi.
   1. - [ ] Cargar la imagen de Ubiquity Robot y ROS. [Descargar](https://downloads.ubiquityrobotics.com/pi.html)
   2. - [ ] Configurar una VPN con acceso para la RPi y la laptop.			
 2. - [ ] [Prueba de banco del motor, el manejador del motor y teensy](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller	).
 2. - [ ] Cargar Teensy  con el codigo y probar el controlador del motor.
 2. - [ ] Probar motor.
-2. - [ ] [Probar el potenciometro de prueba usado para medir el angulo de giro de la direccion](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller#steer-angle-sensor)
+2. - [ ] [Probar el potenciómetro de prueba usado para medir el angulo de giro de la direccion](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller#steer-angle-sensor)
 2. - [ ] Probar controlar el motor usando comandos twist (..?)			
 2. - [ ] Poner orden para GPS, IMU y herramientas relacionadas.
 2. - [ ] Probar funcionamiento, la conectividad y los paquetes inclueyento la localizacion del robot.
 2. - [ ] En prueba alterna de vehiculo, logear el archivo ROS bag		
-2. - [ ] [Comprar tractor](https://vehiculo.mercadolibre.com.ar/MLA-785098879-mini-tractor-poulan-pro-19-hp-42-usa-envio-gratis-consulte-_JM).
-2. - [ ] Ordenar el controlador de direccion, estop y el sensor de angulo.
-2. [ ] Motor Direccion electro hidraulica. https://articulo.mercadolibre.com.ar/MLA-659963728-motor-bomba-direccion-electro-hidraulica-kangoo-dp-_JM  Cremallera https://articulo.mercadolibre.com.ar/MLA-742299531-cremallera-direccion-hidraulica-chevrolet-onix-spin-cobalt-_JM?quantity=1
-2. - [ ] Fabricar los topes para el motor de direccion, los sensores odometricos y el sensor de angulo de dirección.
-2. - [ ] Fabricar los topes para el motor de dirección.
-2. - [ ] Fabricar el encastre para el sensor de angulo.			
-2. - [ ] Probar controlar los ocho canales de relay desde la RPi.		
-2. - [ ] Instalar el motor de dirección.
-2. - [ ] Instalar el sensor de ángulo.
-2. - [ ] Instalar el actuador del control de transimision.
-2. - [ ] Probar el control de columna de dirección.
-2. - [ ] Probar el control de la transmisión.
-2. - [ ] Ordenar el equipacmiento para capturar la odometría.			
-2. - [ ] Instalar el equipo de captura de información odométrica.
-2. - [ ] Probar recolección del sensor de velocidad de rueda / odometría.
-2. - [ ] Crear el cableado de las plaquetas e entrono.			
-2. - [ ] Instalar estop.
-2. - [ ] Instalar el tanque de combustible, baeria y la valvula de control de combustible.
-2. - [ ] Probar arranque del motor y los controles.
-2. - [ ] Actualizar el archivo URDF usando la planilla de ayuda URDF.
-2. - [ ] Probar el control de la columna de direccion y capturar información del comportamiento de la dirección.
-2. - [ ] Instalar el actuador del control del cebador del motor.
-2. - [ ] Actualizar la localización y los datos odométricos.
-2. - [ ] Probar el desempeño de la linea AB.
-2. - [ ] Probar un nodo mas robusto de diagnostico (ver el trabajo de Sojin's sobre control y prueba de giro de ruedas)
+2. - [ ] Comprar.
+  1. - [ ] [Tractor](https://vehiculo.mercadolibre.com.ar/MLA-785098879-mini-tractor-poulan-pro-19-hp-42-usa-envio-gratis-consulte-_JM).
+  2. - [ ] Controlador de direccion.
+  2. - [ ] estop.
+  2. - [ ] Sensor de angulo.
+  2. - [ ] Motor Direccion electro hidraulica. https://articulo.mercadolibre.com.ar/MLA-659963728-motor-bomba-direccion-electro-hidraulica-kangoo-dp-_JM  Cremallera https://articulo.mercadolibre.com.ar/MLA-742299531-cremallera-direccion-hidraulica-chevrolet-onix-spin-cobalt-_JM?quantity=1
+2. - [ ] Mecánica 1.
+  1. - [ ] Fabricar los topes para el motor de dirección, los sensores odometricos y el sensor de angulo de dirección.
+  2. - [ ] Fabricar los topes para el motor de dirección.
+  2. - [ ] Fabricar el encastre para el sensor de angulo.			
+  2. - [ ] Probar controlar los ocho canales de relay desde la RPi.		
+  2. - [ ] Instalar el motor de dirección.
+  2. - [ ] Instalar el sensor de ángulo.
+  2. - [ ] Instalar el actuador del control de transimision.
+2. - [ ] Pruebas 1.
+  1. - [ ] Probar el control de columna de dirección.
+  2. - [ ] Probar el control de la transmisión.
+  2. - [ ] Ordenar el equipacmiento para capturar la odometría.			
+  2. - [ ] Instalar el equipo de captura de información odométrica.
+  2. - [ ] Probar recolección del sensor de velocidad de rueda / odometría.
+2 - [ ] Mecánica 2
+  2. - [ ] Hacer el cableado de las plaquetas e entrono.			
+  2. - [ ] Instalar estop.
+  2. - [ ] Instalar el tanque de combustible, baeria y la valvula de control de combustible.
+2. - [ ] Pruebas 2.
+  1. - [ ] Probar arranque del motor y los controles.
+  2. - [ ] Actualizar el archivo URDF usando la planilla de ayuda URDF.
+  2. - [ ] Probar el control de la columna de direccion y capturar información del comportamiento de la dirección.
+2. - [ ] Mecánica 3.
+  1. - [ ] Instalar el actuador del control del cebador del motor.
+2. - [ ] Pruebas 3.
+  1. - [ ] Actualizar la localización y los datos odométricos.
+  2. - [ ] Probar el desempeño de la linea AB.
+  2. - [ ] Probar un nodo mas robusto de diagnostico (ver el trabajo de Sojin's sobre control y prueba de giro de ruedas)
 
 ### Lista Secundaria.
 3. - [ ] Configurar las comunicaciones (Radio, Celular, Hombre muerto o semáforo de banderas (?). Talvez con VPN, Tal vez con productos Ubiquiti o Microtik. Entonces deberemos fijar un estándar. Nota rje1974: En mi opinión creo que hay que usar las tecnologías con las que estamos mas familiarizados y están mas extendidas en Argentina y seguramente en el resto de latinoamérica. Ubiquiti esta muy extendida y para redes celulares no tengo una opinión en firme, si se que hoy en dia empieza a haber problemas entre estructuras 2G (EDGE) y las 4G por experiencias en Salta donde por ausencia de tecnología
