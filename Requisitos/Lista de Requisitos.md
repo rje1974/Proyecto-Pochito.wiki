@@ -1,8 +1,8 @@
 ### Lista principal. (30/07/2019)
 
 1. - [X] ROS.
-  1. - [X] [Instalar ROS en una laptop corriendo Ubuntu 16.04](https://github.com/linorobot/rosme).
-  2. - [ ] Ver los tutoriales de ROS [Ver 1](http://wiki.ros.org/ROS/Tutorials/) [Ver 2](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&index=1  )
+    1. - [X] [Instalar ROS en una laptop corriendo Ubuntu 16.04](https://github.com/linorobot/rosme).
+    2. - [ ] Ver los tutoriales de ROS [Ver 1](http://wiki.ros.org/ROS/Tutorials/) [Ver 2](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&index=1  )
 2. - [ ] Simulación.
   1. - [X]  [Instalar Turtlesim y Stage con gamepad en una laptop](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation). (Opcional)
   2. - [ ] Instalar Turtlebot en una laptop.(Opcional):  
