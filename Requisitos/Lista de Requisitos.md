@@ -1,4 +1,4 @@
-### Lista principal.
+### Lista principal. (30/07/2019)
 
 1. - [X] ROS.
   1. - [X] [Instalar ROS en una laptop corriendo Ubuntu 16.04](https://github.com/linorobot/rosme).
