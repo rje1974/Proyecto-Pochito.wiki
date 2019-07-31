@@ -1,18 +1,18 @@
 ### Lista principal. (30/07/2019)
 
 1. - [X] ROS.
-   1. - [X] [Instalar ROS en una laptop corriendo Ubuntu 16.04](https://github.com/linorobot/rosme).
-   2. - [ ] Ver los tutoriales de ROS [Ver 1](http://wiki.ros.org/ROS/Tutorials/) [Ver 2](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&index=1  )
+    1. - [X] [Instalar ROS en una laptop corriendo Ubuntu 16.04](https://github.com/linorobot/rosme).
+    2. - [ ] Ver los tutoriales de ROS [Ver 1](http://wiki.ros.org/ROS/Tutorials/) [Ver 2](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&index=1  )
 2. - [ ] Simulación.
-  1. - [X]  [Instalar Turtlesim y Stage con gamepad en una laptop](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation). (Opcional)
-  2. - [ ] Instalar Turtlebot en una laptop.(Opcional):  
-  3. - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
+    1. - [X]  [Instalar Turtlesim y Stage con gamepad en una laptop](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation). (Opcional)
+    2. - [ ] Instalar Turtlebot en una laptop.(Opcional):  
+    3. - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
 3. - [ ] Pruebas de manejo y navegación.
-  1. - [ ] Prueba de manejo usando gamepad (xbox360 ?) en Stage.
-  2. - [ ] Prueba de navegación usando rviz y puntos GPS		Incompleto		Steps 1-4.3 can be tested in a single download with docker container https://github.com/ros-agriculture/ros_lawn_tractor
+    1. - [ ] Prueba de manejo usando gamepad (xbox360 ?) en Stage.
+    2. - [ ] Prueba de navegación usando rviz y puntos GPS		Incompleto		Steps 1-4.3 can be tested in a single download with docker container https://github.com/ros-agriculture/ros_lawn_tractor
 4. - [ ] RPi.
-  1. - [ ] Cargar la imagen de Ubiquity Robot y ROS. [Descargar](https://downloads.ubiquityrobotics.com/pi.html)
-  2. - [ ] Configurar una VPN con acceso para la RPi y la laptop.			
+    1. - [ ] Cargar la imagen de Ubiquity Robot y ROS. [Descargar](https://downloads.ubiquityrobotics.com/pi.html)
+    2. - [ ] Configurar una VPN con acceso para la RPi y la laptop.			
 2. - [ ] [Prueba de banco del motor, el manejador del motor y teensy](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller	).
 2. - [ ] Cargar Teensy  con el codigo y probar el controlador del motor.
 2. - [ ] Probar motor.
