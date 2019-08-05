@@ -1,5 +1,5 @@
 ## Plan de trabajo.
-El plan de trabajo  en versión detallada y de seguimiento, version corta esta [aquí](https://github.com/rje1974/ros_lawn_tractor#plan-de-trabajo). Esto esta marcado por la fecha de arribo de Droter a Argentina que es el viernes 16 de agosto de 2019 y su partida el día 25 de agosto de 2019.
+El plan de trabajo  en versión detallada y de seguimiento, version corta esta [aquí](https://github.com/rje1974/ros_lawn_tractor#plan-de-trabajo) y recuerde que esto se va elaborando sobre la marcha, principalmente "porque esta sucediendo". El proyecto organizativamente y cronológicamente gira entorno a la visita de Droter a Argentina y esta se da entre el viernes 16 de agosto de 2019 y el 25 de agosto de 2019.
 
 - [ ] Planear el proyecto.
   - [ ] Esto y no va a estar terminado hasta el final.
@@ -31,11 +31,15 @@ El plan de trabajo  en versión detallada y de seguimiento, version corta esta [
   - [ ] Obtener elementos en la lista de materiales.
   - [ ] Preparar alertas por faltantes de electrónica. Un correo pre datado para Matt.
   - [ ] Probar los materiales.
-- [ ] Modo prueba.
-  - [ ] Ejecutar el proyecto.
-  - [ ] Documentar la ejecución del proceso.
+- [ ] Modo prueba. (Trenque Lauquen)
+  - [ ] Simular Ejecución del proyecto.
+  - [ ] Simular Documentar el proceso.
   - [ ] Analizar lo sucedido.
-- [ ] Modo desarrollo.
+- [ ] Modo desarrollo. (Buenos Aires)
+  - [ ] Ejecutar el proyecto BETA.
+  - [ ] Documentar la ejecución del proceso BETA.
+  - [ ] Analizar lo sucedido BETA.
+- [ ] Modo Implementación. (Buenos Aires)
   - [ ] Ejecutar el proyecto.
   - [ ] Documentar la ejecución del proceso.
   - [ ] Analizar lo sucedido.
