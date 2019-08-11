@@ -5,6 +5,7 @@ Hola, bienvenidos a la wiki del [Proyecto Pochito](https://github.com/rje1974/ro
 
 1. [Objetivos](https://github.com/rje1974/ros_lawn_tractor/wiki/Objetivos).
 2. [Hoja de ruta](https://github.com/rje1974/ros_lawn_tractor/wiki/Hoja-De-Ruta).
+3. [Calendario](https://calendar.google.com/calendar/embed?src=j86c0i8uqirp9thllebso7lu74%40group.calendar.google.com&ctz=America%2FArgentina%2FBuenos_Aires).
 3. [Proceso](https://github.com/rje1974/ros_lawn_tractor/wiki/Proceso).
 4. [Antecedentes](https://github.com/rje1974/ros_lawn_tractor/wiki/Antecedentes).
 
