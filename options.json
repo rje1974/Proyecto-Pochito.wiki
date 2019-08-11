@@ -6,11 +6,8 @@
   },
   "rules": {
     "exclude": [
-      "Instalando_Drivers_USBaSERIAL.md",
-      "Instalando_Swiftconsole.md"
     ],
     "order": [
-      "Instalacion.md"
     ]
   },
   "separator": ":-",
