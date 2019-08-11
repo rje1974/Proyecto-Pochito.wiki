@@ -4,12 +4,9 @@
 Hola, bienvenidos a la wiki del [Proyecto Pochito](https://github.com/rje1974/ros_lawn_tractor). Aquí encontrarás nuestro esfuerzo por reproducir el mismo en la documentación, la cual está lejos de la perfección y necesita de la ayuda de los usuarios, voluntarios y Usted para mejorar. Este proceso esta sucediendo ahora y es por esto que Usted encontrará links rotos, malas traducción, errores varios y nuevamente le repetimos los cuales le agradeceremos nos comunique. A modo de que todo le resulte mas sencillo le recomendamos leer la misma en este orden:
 
 1. [Objetivos](https://github.com/rje1974/ros_lawn_tractor/wiki/Objetivos).
-2. [Hoja de ruta](https://github.com/rje1974/ros_lawn_tractor/wiki/Hoja-De-Ruta).
+2. [Plan de trabajo](https://github.com/rje1974/ros_lawn_tractor/wiki/Hoja-De-Ruta).
 3. [Calendario](https://calendar.google.com/calendar/embed?src=j86c0i8uqirp9thllebso7lu74%40group.calendar.google.com&ctz=America%2FArgentina%2FBuenos_Aires).
 3. [Proceso](https://github.com/rje1974/ros_lawn_tractor/wiki/Proceso).
-4. [Antecedentes](https://github.com/rje1974/ros_lawn_tractor/wiki/Antecedentes).
-
-
 
 ##### Participación.
 Este es un proyecto abierto. Si usted esta interesado en participar esta invitado a trabajar con el equipo. Solo debe de presentarse en alguno de los canales de comunicación. Para facilitar el trabajo en grupo y a distancia trabajamos en las siguientes plataformas:
