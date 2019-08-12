@@ -22,22 +22,24 @@ Esta es un lista de los insumos que hacen falta para el trabajo con sus correspo
 
 - [x] Partes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4a.jpg)
 
-- [x] Sensor. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/5.jpeg)
+- [x] Sensor. ![Sensor](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/5.jpeg)
 
-- [x] StepDown. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6.jpeg)
+- [x] StepDown. ![StepDown](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6.jpeg)
 
-- [x] StepDown. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6a.jpeg)
+- [x] StepDown. ![StepDown](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6a.jpeg)
 
 - [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/7.jpg)
 
-- [x] Control. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Control.jpg)
+- [x] Control. ![Control](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Control.jpg)
 
-- [x] estop. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Corte.jpg)
+- [x] estop. ![estop](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Corte.jpg)
 
-- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P1.jpg)
-- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P2.jpg)
-- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P3.jpg)
-- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P4.jpg)
+- [x] Enchufes. ![Enchufes](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P1.jpg)
+- [x] Enchufes. ![Enchufes](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P2.jpg)
+- [x] Enchufes. ![Enchufes](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P3.jpg)
+- [x] Enchufes. ![Enchufes](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P4.jpg)
+
+- [x] Tensy. ![Tensy](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Tensy.jpg)
 
 
 2. - [ ] Controlador de direccion.
