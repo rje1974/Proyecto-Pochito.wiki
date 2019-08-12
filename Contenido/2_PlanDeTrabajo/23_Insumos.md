@@ -5,7 +5,7 @@ Esta es un lista de los insumos que hacen falta para el trabajo con sus correspo
 Tractor Corta Cesped Poulan Pro Motor B&s 19.5hp 46
 [Aquí](https://vehiculo.mercadolibre.com.ar/MLA-791684400-tractor-corta-cesped-poulan-pro-motor-bs-195hp-46-ultimos-_JM)
 
-Poulan  Pro USA [Aquí](https://vehiculo.mercadolibre.com.ar/MLA-787210666-tractor-todas-las-marcas-envio-gratis-contado-efectivo-_JM)
+[Poulan  Pro USA](https://vehiculo.mercadolibre.com.ar/MLA-787210666-tractor-todas-las-marcas-envio-gratis-contado-efectivo-_JM)
 
 
 Tractor Automático Huqsvarna [Aquí](https://articulo.mercadolibre.com.ar/MLA-784826746-tractor-automatico-huqsvarna-_JM)
