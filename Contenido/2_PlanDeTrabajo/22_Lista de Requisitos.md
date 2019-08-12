@@ -3,30 +3,32 @@
 1. - [X] ROS.
     1. - [X] [Instalar ROS en una laptop corriendo Ubuntu 16.04](https://github.com/linorobot/rosme).
     2. - [ ] Ver los tutoriales de ROS [Ver 1](http://wiki.ros.org/ROS/Tutorials/) [Ver 2](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&index=1  )
-2. - [ ] Simulación.
-    1. - [X]  [Instalar Turtlesim y Stage con gamepad en una laptop](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation). (Opcional)
-    2. - [ ] Instalar Turtlebot en una laptop.(Opcional):  
-    3. - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
-3. - [ ] Pruebas de manejo y navegación.
-    1. - [ ] Prueba de manejo usando gamepad (xbox360 ?) en Stage.
-    2. - [ ] Prueba de navegación usando rviz y puntos GPS		Incompleto		Steps 1-4.3 can be tested in a single download with docker container https://github.com/ros-agriculture/ros_lawn_tractor
+    2. - [ ] Simulación.
+        1. - [X]  [Instalar Turtlesim y Stage con gamepad en una laptop](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation). (Opcional)
+        2. - [ ] Instalar Turtlebot en una laptop.(Opcional):  
+        3. - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
+    3. - [ ] Pruebas de manejo y navegación.
+        1. - [ ] Prueba de manejo usando gamepad (xbox360 ?) en Stage.
+        2. - [ ] Prueba de navegación usando rviz y puntos GPS		Incompleto		Steps 1-4.3 can be tested in a single download with docker container https://github.com/ros-agriculture/ros_lawn_tractor
 4. - [ ] RPi.
-    1. - [ ] Cargar la imagen de Ubiquity Robot y ROS. [Descargar](https://downloads.ubiquityrobotics.com/pi.html)
+    1. - [ ] Descargar la imagen de Ubiquity Robot y ROS. [Descargar](https://downloads.ubiquityrobotics.com/pi.html)
+    1. - [ ] Cargar la imagen de Ubiquity Robot y ROS.
+
     2. - [ ] Configurar una VPN con acceso para la RPi y la laptop.			
-2. - [ ] [Prueba de banco del motor, el manejador del motor y teensy](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller	).
-2. - [ ] Cargar Teensy  con el codigo y probar el controlador del motor.
-2. - [ ] Probar motor.
-2. - [ ] [Probar el potenciómetro de prueba usado para medir el angulo de giro de la direccion](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller#steer-angle-sensor)
-2. - [ ] Probar controlar el motor usando comandos twist (..?)			
-2. - [ ] Poner orden para GPS, IMU y herramientas relacionadas.
-2. - [ ] Probar funcionamiento, la conectividad y los paquetes inclueyento la localizacion del robot.
+5. - [ ] Mecánica.
+  1. - [ ] [Prueba de banco del motor, el manejador del motor y teensy](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller	).
+  2. - [ ] Cargar Teensy  con el codigo y probar el controlador del motor.
+  2. - [ ] Probar motor.
+  2. - [ ] [Probar el potenciómetro de prueba usado para medir el angulo de giro de la direccion](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller#steer-angle-sensor)
+  2. - [ ] Probar controlar el motor usando comandos twist (..?)			
+  2. - [ ] Poner orden para GPS, IMU y herramientas relacionadas.
+  2. - [ ] Probar funcionamiento, la conectividad y los paquetes inclueyento la localizacion del robot.
 2. - [ ] En prueba alterna de vehiculo, logear el archivo ROS bag		
-2. - [ ] Comprar.
-  1. - [ ] [Tractor](https://vehiculo.mercadolibre.com.ar/MLA-785098879-mini-tractor-poulan-pro-19-hp-42-usa-envio-gratis-consulte-_JM).
-  2. - [ ] Controlador de direccion.
-  2. - [ ] estop.
-  2. - [ ] Sensor de angulo.
-  2. - [ ] Motor Direccion electro hidraulica. https://articulo.mercadolibre.com.ar/MLA-659963728-motor-bomba-direccion-electro-hidraulica-kangoo-dp-_JM  Cremallera https://articulo.mercadolibre.com.ar/MLA-742299531-cremallera-direccion-hidraulica-chevrolet-onix-spin-cobalt-_JM?quantity=1
+
+
+
+
+
 2. - [ ] Mecánica 1.
   1. - [ ] Fabricar los topes para el motor de dirección, los sensores odometricos y el sensor de angulo de dirección.
   2. - [ ] Fabricar los topes para el motor de dirección.

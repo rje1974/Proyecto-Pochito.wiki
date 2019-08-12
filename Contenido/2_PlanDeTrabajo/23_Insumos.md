@@ -38,3 +38,8 @@ Esta es un lista de los insumos que hacen falta para el trabajo con sus correspo
 - [x] P1. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P2.jpg)
 - [x] P1. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P3.jpg)
 - [x] P1. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P4.jpg)
+
+
+2. - [ ] Controlador de direccion.
+2. - [ ] estop.
+2. - [ ] Sensor de angulo.
