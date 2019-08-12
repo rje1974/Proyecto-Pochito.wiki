@@ -12,32 +12,32 @@ Esta es un lista de los insumos que hacen falta para el trabajo con sus correspo
 - [x] Cytron. ![Cytron](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/3.jpeg)
 ![Cytron](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/3a.jpeg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/1.jpg)
+- [x] Corta corriente. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/1.jpg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/1a.jpeg)
+- [x] Agarre. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/1a.jpeg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/2.jpg)
+- [x] Fusiblera. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/2.jpg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4.jpg)
+- [x] Brazo Actuador. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4.jpg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4a.jpg)
+- [x] Partes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4a.jpg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/5.jpeg)
+- [x] Sensor. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/5.jpeg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6.jpeg)
+- [x] StepDown. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6.jpeg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6a.jpeg)
+- [x] StepDown. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6a.jpeg)
 
 - [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/7.jpg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Control.jpg)
+- [x] Control. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Control.jpg)
 
-- [x] Algo. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Corte.jpg)
+- [x] estop. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Corte.jpg)
 
-- [x] P1. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P1.jpg)
-- [x] P1. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P2.jpg)
-- [x] P1. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P3.jpg)
-- [x] P1. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P4.jpg)
+- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P1.jpg)
+- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P2.jpg)
+- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P3.jpg)
+- [x] Enchufes. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/P4.jpg)
 
 
 2. - [ ] Controlador de direccion.
