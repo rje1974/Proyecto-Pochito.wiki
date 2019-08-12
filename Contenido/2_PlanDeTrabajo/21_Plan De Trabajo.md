@@ -9,9 +9,8 @@ El plan de trabajo  en versión detallada y de seguimiento, version corta esta [
   - [x] Comprar pasajes.
   - [x] Preparar alertas de documentación. Un correo predatado para Matt.
   - [ ] Organizar actividades y armar una "agenda".
-    - [ ] Actividades principales.
-    - [ ] Actividades secundarias.
-    - [ ] Actividades terciarias.
+    - [x] Actividades principales.
+    - [x] Actividades secundarias.
     - [ ] Esparcimiento.
 
 - [ ] Comunicación del proyecto.
