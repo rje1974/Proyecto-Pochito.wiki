@@ -1,3 +1,9 @@
-Como la idea es reproducir todo desde "CERO".Comenzamos desde una maquina vacía. Arrancamos con una laptop dell (que no es lo ideal), deberíamos aspirar a algo con mejores prestaciones, pues cuando empezamos con las simulaciones se complica. No tengo en claro que seria lo mejor, supongo que una maquina de escritorio con una tarjeta de video acorde a las necesidades. En cuanto al sistema operativo, por las lecturas que hice de la documentación, todo gira entorno a ubuntu y mas específicamente a la vrs 16.04, así que pues por esta vamos. Inicialmente no iba a incluir en esta sección las herramientas de documentación usadas; pero como tengo como objetivo detallar las dependencias también, considero que que es importante.
 
-![laptop](https://raw.githubusercontent.com/rje1974/ros_lawn_tractor/master/site/photo/IMG_20190617_201732.jpg)
+Esta es una lista del software que vamos a instalar.
+
+### BalenaEtcher.
+Siempre es importante tener una buena herramienta para quemar imágenes y esta es una.
+
+ubuntu vrs 16.04.
+Atom.
+BalenaEtcher.
