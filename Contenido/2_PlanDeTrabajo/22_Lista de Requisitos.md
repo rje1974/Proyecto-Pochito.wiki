@@ -4,21 +4,24 @@
     1. - [X] [Instalar ROS en una laptop corriendo Ubuntu 16.04](https://github.com/linorobot/rosme).
     2. - [ ] Ver los tutoriales de ROS [Ver 1](http://wiki.ros.org/ROS/Tutorials/) [Ver 2](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&index=1  )
     2. - [ ] Simulación.
-        1. - [X]  [Instalar Turtlesim y Stage con gamepad en una laptop](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation). (Opcional)
-        2. - [ ] Instalar Turtlebot en una laptop.(Opcional):  
-        3. - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
+        - [X]  [Instalar Turtlesim y Stage](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation) con gamepad en una laptop. (Opcional)
+        - [ ] Instalar Turtlebot en una laptop.(Opcional):  
+        - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
     3. - [ ] Pruebas de manejo y navegación.
         1. - [ ] Prueba de manejo usando gamepad (xbox360 ?) en Stage.
         2. - [ ] Prueba de navegación usando rviz y puntos GPS		Incompleto		Steps 1-4.3 can be tested in a single download with docker container https://github.com/ros-agriculture/ros_lawn_tractor
+
 4. - [ ] RPi.
     1. - [ ] Descargar la imagen de Ubiquity Robot y ROS. [Descargar](https://downloads.ubiquityrobotics.com/pi.html)
     1. - [ ] Cargar la imagen de Ubiquity Robot y ROS.
 
-    2. - [ ] Configurar una VPN con acceso para la RPi y la laptop.			
-5. - [ ] Mecánica.
-  1. - [ ] [Prueba de banco del motor, el manejador del motor y teensy](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller	).
-  2. - [ ] Cargar Teensy  con el codigo y probar el controlador del motor.
-  2. - [ ] Probar motor.
+    2. - [ ] Configurar una VPN con acceso para la RPi y la laptop.
+
+
+3. - [ ] Mecánica.
+    - [ ] [Prueba de banco del motor, el manejador del motor y teensy](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller	).
+    - [ ] Cargar Teensy  con el codigo y probar el controlador del motor.
+    - [ ] Probar motor.
   2. - [ ] [Probar el potenciómetro de prueba usado para medir el angulo de giro de la direccion](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller#steer-angle-sensor)
   2. - [ ] Probar controlar el motor usando comandos twist (..?)			
   2. - [ ] Poner orden para GPS, IMU y herramientas relacionadas.
@@ -98,18 +101,18 @@ What vehicle specific parameters need to be known and input at this point?
 4. - [ ] Run 12 volt to the storage unit
 4. - [ ] Configure one drawer as a distribution point for 12 volt and 5 volt supplies (e.g. use multi-port cigarette to USB)
 4. - [ ] Run 5 volt to RPi; Run 5 volt to RTK
-4. - [ ] Put IMU and RPi in first bin
+4. - [ ] Pner IMU y RPi en el primer canasto (bin).
 4. - [ ] Put RTK in second bin (remove RS232 cable; Cut hole in back for antenae; Cut hole for 12 volt in; Cut hole for RS232; Decide where to fasten the antenae for CORS correction)
 4. - [ ] Can I run a test with ROS driving the JRK with only the heading?
-4. - [ ] Test IMU on the tractor
+4. - [ ] Probar IMU en el tractor
 4. - [ ] Get my Tinkerforge working correctly
 4. - [ ] Install camera feed into RPi and check CPU utilization
 4. - [ ] Mount components on board to go on top of tractor
 4. - [ ] Buy and install mu-metal to shield IMU
-4. - [ ] Install a 12 volt powered USB hub
+4. - [ ] Instalar un enrutador USB de 12 voltios.
 4. - [ ] Create a board to hold 7 JRK units (steering, clutch, brake, throttle, implement, PTO, ??)
-4. - [ ] Install better RS232 to USB for GPS signal
-4. - [ ] Zip tie the components to the board
+4. - [ ] Instalar mejor RS232 a USB para la señal GPS.
+4. - [ ] Precintar componentes en la placa.
 4. - [ ] Mount 5 pin connectors to the JRK units
 4. - [ ] Get the solution from zeromechatronics
 4. - [ ] Run a simulation showing an example tractor running 4 waypoints with a Google map or similar visual.  Similar to this example in Dronekit http://python.dronekit.io/examples/guided-set-speed-yaw-demo.html  (e.g. Have a launch file it reads WPs in a config file and would automatically start the drive.  This could be a Jupyter notebook that has a run/play button or just a launch file.)  The user might be encouraged to input their own wps for fun.)
