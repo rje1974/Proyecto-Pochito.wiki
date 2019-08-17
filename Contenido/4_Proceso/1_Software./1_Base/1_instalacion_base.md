@@ -46,6 +46,11 @@ sudo apt-get update
 ```
 sudo apt-get install code # or code-insiders
 ```
+Despues debemos instalar las siguiente extenciones con el objeto de tenes una vida mas sencilla.
+
+ROS plugin y ROS Bag.
+
+
 
 ## Arduino IDE.
 ```
