@@ -12,29 +12,29 @@ Este simulador corre en Ubuntu 16.04 y ROS Kinetic.
 
 
 ```
-cd catkin_ws/src
+cd ./home/USER/catkin_ws/src # Ir al directorio del entorno.
 ```
-
+reemplazar el "USER" con tu usuario porque estamos yendo a tu directorio.
 ```
-prompt/catkin_ws/src$ git clone https://github.com/ros-agriculture/ros_lawn_tractor.git
-```
-```
-prompt/catkin_ws/src$ git clone https://github.com/bsb808/geonav_transform.git
+USER/catkin_ws/src$ git clone https://github.com/ros-agriculture/ros_lawn_tractor.git
 ```
 ```
-prompt/catkin_ws/src$ cd ..
+USER/catkin_ws/src$ git clone https://github.com/bsb808/geonav_transform.git
 ```
 ```
-prompt/catkin_ws$ rosdep update
+USER/catkin_ws/src$ cd ..
 ```
 ```
-prompt/catkin_ws$ rosdep install -y --from-paths . --ignore-src --rosdistro ${ROS_DISTRO}
+USER/catkin_ws$ rosdep update
 ```
 ```
-prompt/catkin_ws$ sudo apt-get install python-catkin-tools
+USER/catkin_ws$ rosdep install -y --from-paths . --ignore-src --rosdistro ${ROS_DISTRO}
 ```
 ```
-prompt/catkin_ws$ catkin build
+USER/catkin_ws$ sudo apt-get install python-catkin-tools
+```
+```
+USER/catkin_ws$ catkin build
 ```
 ```
 prompt/catkin_ws$ source devel/setup.bash
@@ -42,10 +42,10 @@ prompt/catkin_ws$ source devel/setup.bash
 
 Add new catkin build source to your startup script.
 ```
-prompt/catkin_ws$ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+USER/catkin_ws$ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
 ```
-prompt/catkin_ws$ roslaunch lawn_tractor_sim lawn_tractor_sim.launch
+USER/catkin_ws$ roslaunch lawn_tractor_sim lawn_tractor_sim.launch
 ```
 
 ## Docker

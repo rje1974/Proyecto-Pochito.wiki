@@ -60,6 +60,9 @@ wget https://www.arduino.cc/download.php?f=/arduino-nightly-linux64
 tar -xf download.php?f=%2Farduino-nightly-linux64.tar.xz
 ```
 
+https://www.pjrc.com/teensy/td_download.html
+
+wget https://www.pjrc.com/teensy/td_147/TeensyduinoInstall.linux64
 
 ### zerotier
 ```
