@@ -10,21 +10,43 @@ Si Usted no tiene Ubuntu 16.04 instalado en su comutadora corriendo ROS Kinetic.
 
 Este simulador corre en Ubuntu 16.04 y ROS Kinetic.
 
-<pre>
 
-prompt$ cd catkin_ws/src
+```
+cd catkin_ws/src
+```
+
+```
 prompt/catkin_ws/src$ git clone https://github.com/ros-agriculture/ros_lawn_tractor.git
+```
+```
 prompt/catkin_ws/src$ git clone https://github.com/bsb808/geonav_transform.git
+```
+```
 prompt/catkin_ws/src$ cd ..
+```
+```
 prompt/catkin_ws$ rosdep update
+```
+```
 prompt/catkin_ws$ rosdep install -y --from-paths . --ignore-src --rosdistro ${ROS_DISTRO}
+```
+```
 prompt/catkin_ws$ sudo apt-get install python-catkin-tools
+```
+```
 prompt/catkin_ws$ catkin build
+```
+```
 prompt/catkin_ws$ source devel/setup.bash
-#Add new catkin build source to your startup script.
+```
+
+Add new catkin build source to your startup script.
+```
 prompt/catkin_ws$ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+```
+```
 prompt/catkin_ws$ roslaunch lawn_tractor_sim lawn_tractor_sim.launch
-</pre>
+```
 
 ## Docker
 If you have docker installed skip to Download Start File.<br />
