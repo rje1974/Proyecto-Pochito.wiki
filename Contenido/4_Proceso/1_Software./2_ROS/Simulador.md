@@ -49,22 +49,24 @@ prompt/catkin_ws$ roslaunch lawn_tractor_sim lawn_tractor_sim.launch
 ```
 
 ## Docker
-If you have docker installed skip to Download Start File.<br />
-<br />
-**Install Docker** <br />
-Docker install instructions - https://docs.docker.com/install/ <br />
-<br />
+If you have docker installed skip to Download Start File.
 
-**Download Start File**<br />
-<pre>
+**Install Docker**
+Docker install instructions - https://docs.docker.com/install/
+
+**Download Start File**
+```
 prompt$ wget https://raw.githubusercontent.com/ros-agriculture/ros_lawn_tractor/master/docker/start.sh
+```
+```
 prompt$ chmod +x start.sh
+```
+```
 prompt$ ./start.sh
-</pre>
+```
+```
 ..... wait for image to download ......
-<pre>
+```
+```
 docker/prompt$ roslaunch lawn_tractor_sim lawn_tractor_sim.launch
-</pre>
-
-<br /><br />
-<br /><br />
+```
