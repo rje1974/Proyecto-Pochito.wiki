@@ -113,3 +113,8 @@ No fue nada sencilla la instalacion. La mayoria de la informacion y ajuste lo sa
 ```
 curl -s https://install.zerotier.com | sudo bash
 ```
+
+Agregamos nuestra base a la red.
+```
+sudo zerotier-cli join 3efa5cb78aba755f
+```
