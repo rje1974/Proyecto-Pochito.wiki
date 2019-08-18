@@ -58,7 +58,7 @@ La instalación consta de dos partes: el IDE de Arduino y el plugin para manejar
 
 ### Arduino IDE.
 
-Instalamos los paquetes necesarios para que la instalacion se desarrolle de forma correcta.
+Instalamos los paquetes necesarios para que la instalación se desarrolle de forma correcta.
 ```
 sudo aptitude install gcc gcc-avr avrdude avr-libc default-jre libjna-java librxtx-java
 ```
@@ -105,6 +105,9 @@ chmod +x TeensyduinoInstall.linux64
 
 ### Prueba.
 Una vez terminado y para ver que tenemos todo OK, vamos a hacer una prueba básica haciendo que parpadee un led. Esto esta pendiente de documentar pero tengo algunas capturas de pantallas que estan un poco sucias.
+
+### Observaciones.
+No fue nada sencilla la instalacion. La mayoria de la informacion y ajuste lo saque de esta pagina. https://baheyeldin.com/linux/how-to-install-arduino-ide-and-teensy-on-ubuntu-1604.html
 
 ## zerotier
 ```
