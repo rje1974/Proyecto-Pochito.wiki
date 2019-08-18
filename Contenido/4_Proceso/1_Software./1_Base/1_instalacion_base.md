@@ -52,19 +52,61 @@ ROS plugin y ROS Bag.
 
 
 
-## Arduino IDE.
+## Arduino.
+
+La instalación consta de dos partes: el IDE de Arduino y el plugin para manejar la teensy. Me resulto complicada.
+
+### Arduino IDE.
+
+Instalamos los paquetes necesarios para que la instalacion se desarrolle de forma correcta.
 ```
-wget https://www.arduino.cc/download.php?f=/arduino-nightly-linux64
+sudo aptitude install gcc gcc-avr avrdude avr-libc default-jre libjna-java librxtx-java
 ```
+Descargamos la version que nos corresponde del IDE de arduino. Por como esta planteada la descarga de la pagina es muy posible que nos guarde la misma en la carpeta de descargas. Lo ideal es ponerla en nuestra carpeta. En mi caso termine descargando la vrs arduino-1.8.9-linux64.tar.xz
 ```
-tar -xf download.php?f=%2Farduino-nightly-linux64.tar.xz
+https://www.arduino.cc/en/Main/Software
+```
+Una vez terminada la descarga movemos el archivo de descargas a nuestra carpeta y lo descomprimimos.
+```
+tar -xJvf arduino-1.8.9-linux64.tar.xz
 ```
 
-https://www.pjrc.com/teensy/td_download.html
+```
+mv arduino-1.8.9/ arduino
+```
+```
+cd arduino
+```
 
+```
+sudo ./install.sh
+```
+
+
+### teensy plugin.
+
+```
 wget https://www.pjrc.com/teensy/td_147/TeensyduinoInstall.linux64
+```
+```
+wget https://www.pjrc.com/teensy/49-teensy.rules
+```
+```
+sudo cp 49-teensy.rules /etc/udev/rules.d/
+```
 
-### zerotier
+```
+chmod +x TeensyduinoInstall.linux64
+```
+
+```
+./TeensyduinoInstall.linux64
+```
+
+### Prueba.
+Una vez terminado y para ver que tenemos todo OK, vamos a hacer una prueba básica haciendo que parpadee un led. Esto esta pendiente de documentar pero tengo algunas capturas de pantallas que estan un poco sucias.
+
+## zerotier
 ```
 curl -s https://install.zerotier.com | sudo bash
 ```
