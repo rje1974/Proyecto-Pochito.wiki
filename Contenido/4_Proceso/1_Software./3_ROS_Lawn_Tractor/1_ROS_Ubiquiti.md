@@ -1,18 +1,24 @@
-### Instalando ROS Tractor.
+## ROS Tractor.
+
+### Instalación Imagen ubiquityrobotics.
 En las generales cuando hablamos de ROS tractor, lo estamos haciendo de la imagen de la RPI que cedió Ubiquity Robot a la comunidad ROS.
-Las imagenes estan en este enlace https://downloads.ubiquityrobotics.com/pi.html . Particularmente tuve problemas con la ultima 2019-06-19-ubiquity-xenial-lxde-raspberry-pi.img.xz ,  que cuando estabamos trabajando era la ultima. No puede hacer andar el nodo wifi que monta, asi que use la anterior a esa que es 2019-02-19-ubiquity-xenial-lxde-raspberry-pi.img.xz . Esta tambien tenien algunos problemas de autorizaciones en las llaves pero lo fui resolviendo, como lo veran mas adelante. Comencemos:
+Las imagenes estan en [este enlace](https://downloads.ubiquityrobotics.com/pi.html). Particularmente tuve problemas con la ultima **2019-06-19-ubiquity-xenial-lxde-raspberry-pi.img.xz** , que cuando estabamos trabajando era la ultima. No puede hacer andar el nodo wifi que monta, asi que use la anterior a esa que es **2019-02-19-ubiquity-xenial-lxde-raspberry-pi.img.xz** . Esta también tienen algunos problemas de autorizaciones en las llaves de certificación; pero nada muy complicado y lo fui resolviendo. Comencemos:
 
 ```
 wget https://ubiquity-pi-image.sfo2.cdn.digitaloceanspaces.com/2019-02-19-ubiquity-xenial-lxde-raspberry-pi.img.xz
 ```
 
-La quemamos en una MicroSD con el Balena Etcher y la ponemos en la RPI. La carga inicial es lenta porque tiene que acomodar la imagen al tamaño de la tarjeta. Yo use una de 8 Gb "Clase 10" que tenia a las vueltas. Una vez terminado la carga nos va a mostrar una SSID con el nombre ubiquityrobotXXXX y las "XXXX" son la MAC de nuestra RPI. Yo para hacer mas rapido la conecte con un cable lan a mi red y la busque con el AngryIpScanner, que siempre es util para buscar cosas perdidas en una red. Como ya viene con un servidor SSH instalado y configurado, nos conectamos directo.
+La quemamos en una MicroSD con el Balena Etcher y la ponemos en la RPI. La carga inicial es lenta porque tiene que acomodar la imagen al tamaño de la tarjeta. Yo use una de 8 Gb "Clase 10" que tenia a las vueltas.
+
+### Conectividad.
+Una vez terminado la carga nos va a mostrar una SSID con el nombre **ubiquityrobotXXXX** y las "XXXX" son la MAC de nuestra RPI. Yo para hacer mas rapido la conecte con un cable lan a mi red y la busque con el AngryIpScanner, que siempre es útil para buscar cosas perdidas en una red. Como ya viene con un servidor SSH instalado y configurado, nos conectamos directo.
 
 ```
 ssh ubuntu@192.168.196.140 # la clave inicial es "ubuntu"
 ```
 
-Lo primero que hice fue instalar el zerotier.
+### Accesibilidad.
+Lo primero que hice fue instalar el Zerotier.
 
 ```
 curl -s https://install.zerotier.com | sudo bash
@@ -22,7 +28,9 @@ Agregamos nuestra base a la red.
 ```
 sudo zerotier-cli join 3efa5cb78aba755f
 ```
-Inmediantamente intenete hacer una actualizacion del sistema pero me encontre con un problema en las autorizaciones y con el UTF8. Para lo cual con los siguientes comandos lo solucionan.
+
+### Puesta a punto.
+Inmediatamente intente hacer una actualización del sistema pero me encontré con un problema en las autorizaciones y con el UTF8. Para lo cual con los siguientes comandos lo solucionan.
 ```
 sudo apt-key del 421C365BD9FF1F717815A3895523BAEEB01FA116
 ```
@@ -45,7 +53,7 @@ dpkg-reconfigure locales
 y agregue "es_AR.UTF-8" que me estaba faltando y me tiraba error.
 
 ### Configuración de la Imagen.
-El entorno ROS que brida la imagen necesita de personalizacion para ser funcional. Para eso lo primero que hacemos es detener lo que se esta ejecutanto y podemos romper.
+El entorno ROS que brida la imagen necesita de personalización para ser funcional. Para eso lo primero que hacemos es detener lo que se esta ejecutando y podemos romper.
 
 ```
 sudo systemctl stop roscore.service # Paramos roscore
@@ -115,9 +123,6 @@ export ROS_HOSTNAME=tractor
 export ROS_MASTER_URI=http://tractor:11311
 ```
 
-
-
-<node pkg="rosservice" type="rosservice" name="tractor_startup" args="call --wait /relay_cmd 3 1"/>
 
 I don't know how if it is possible in a clean way. A quick and dirty hack for Linux would be the misuse of the launch-prefix attribute.
 In your package foo, create a file named kickstart with the content
