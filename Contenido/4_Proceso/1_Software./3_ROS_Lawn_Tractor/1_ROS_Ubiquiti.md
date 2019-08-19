@@ -10,7 +10,7 @@ wget https://ubiquity-pi-image.sfo2.cdn.digitaloceanspaces.com/2019-02-19-ubiqui
 
 La quemamos en una MicroSD con el Balena Etcher y la ponemos en la RPI. La carga inicial es lenta porque tiene que acomodar la imagen al tamaño de la tarjeta. Yo use una de 8 Gb "Clase 10" que tenia a las vueltas.
 
-### Conectividad.
+### Conectividad Imagen ubiquityrobotics.
 Una vez terminado la carga nos va a mostrar una SSID con el nombre **ubiquityrobotXXXX** y las "XXXX" son la MAC de nuestra RPI. Yo para hacer mas rapido la conecte con un cable lan a mi red y la busque con el AngryIpScanner, que siempre es útil para buscar cosas perdidas en una red. Como ya viene con un servidor SSH instalado y configurado, nos conectamos directo.
 
 ```
@@ -52,7 +52,7 @@ dpkg-reconfigure locales
 ```
 y agregue "es_AR.UTF-8" que me estaba faltando y me tiraba error.
 
-### Configuración de la Imagen.
+### Configuración ROS Tractor.
 El entorno ROS que brida la imagen necesita de personalización para ser funcional. Para eso lo primero que hacemos es detener lo que se esta ejecutando y podemos romper.
 
 ```
