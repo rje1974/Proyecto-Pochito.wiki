@@ -1,10 +1,11 @@
 + [Inicio.](./home)
 + [Objetivos](./Objetivos).
 + [Plan de trabajo](./21_Plan-De-Trabajo-Proyecto).
-+ [Calendario](.//home/rje1974/github/ros_lawn_tractor_es.wiki/Contenido/3_Calendario/Hoja-De-Ruta.md).
++ [Calendario](./Hoja-De-Ruta).
 + [Proceso](./Proceso).
-  * [Software.](https://github.com/rje1974/Proyecto-Pochito/wiki/1_Software_Introduccion.md)
-  * [ROS.](./ROS.md)
+  * [Software.](./1_instalacion_base)
+  * [ROS.](./1_ROS)
+  * [Lawn.](./2_Lawn)
   * [GPS.](https://github.com/rje1974/ros_lawn_tractor/wiki/GPS) Sobre [Piksi Multi](https://github.com/rje1974/ros_lawn_tractor/wiki/GPS_PiksiMulti_1_1_Comenzando) y [RTK.]()
   * Electromecánica.
 
