@@ -1,7 +1,7 @@
 + [Inicio.](./home)
 + [Objetivos](./Objetivos).
-+ [Plan de trabajo](./Plan/Plan.md).
-+ [Calendario](./Calendario).
++ [Plan de trabajo](./21_Plan De Trabajo Proyecto).
++ [Calendario](.//home/rje1974/github/ros_lawn_tractor_es.wiki/Contenido/3_Calendario/Hoja-De-Ruta.md).
 + [Proceso](./Proceso).
   * [Software.](https://github.com/rje1974/Proyecto-Pochito/wiki/1_Software_Introduccion.md)
   * [ROS.](./ROS.md)
