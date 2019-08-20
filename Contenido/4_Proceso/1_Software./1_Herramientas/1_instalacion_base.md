@@ -26,6 +26,15 @@ La descargue desde la pagina y en formato torrent. Personalmente me da mas garan
 
 ### Atom.
 Lo poco que sé, lo aprendí en el.
+```
+sudo add-apt-repository ppa:webupd8team/atom
+```
+```
+sudo apt-get update
+```
+```
+sudo apt-get install atom
+```
 
 ### VisualCode.
 Es muy similar a atom pero la diferencia principal es que tiene un plugin para ROS.
