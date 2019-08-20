@@ -3,7 +3,7 @@
 + [Plan de trabajo](./Plan/Plan.md).
 + [Calendario](./Calendario).
 + [Proceso](./Proceso).
-  * [Software.](Contenido/4_Proceso/1_Software./1_Software_Introduccion.md)
+  * [Software.](https://github.com/rje1974/Proyecto-Pochito/wiki/1_Software_Introduccion)
   * [ROS.](./ROS.md)
   * [GPS.](https://github.com/rje1974/ros_lawn_tractor/wiki/GPS) Sobre [Piksi Multi](https://github.com/rje1974/ros_lawn_tractor/wiki/GPS_PiksiMulti_1_1_Comenzando) y [RTK.]()
   * Electromecánica.
