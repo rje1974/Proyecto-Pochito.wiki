@@ -5,12 +5,33 @@ Casi toda la documentación que está en [github](https://es.wikipedia.org/wiki/
 
 ### Documentación.
 #### Referencias.
-https://opensource.googleblog.com/2018/10/building-great-open-source-documentation.html
-https://dzone.com/articles/the-anatomy-of-a-great-open-source-documentation-h
-https://github.com/writethedocs/www/blob/master/docs/guide/writing/beginners-guide-to-docs.rst
+Como mi objetivo es tener buena documentación, trate de buscar información sobre como documentar proyectos. No encontré una guía que sea definitiva, pero como para leer y tener como referencia, dejo los siguientes enlaces:
++ [Construyendo Buena documentación Open Source](
+https://opensource.googleblog.com/2018/10/building-great-open-source-documentation.html).
++ [La anatomía de la buena documentación Open Source](
+https://dzone.com/articles/the-anatomy-of-a-great-open-source-documentation-h).
++ [Guía de documentación para principiantes](
+https://github.com/writethedocs/www/blob/master/docs/guide/writing/beginners-guide-to-docs.rst).
+
 #### Herramientas.
-Shutter
-Captura de video.
+##### Shutter.
+Es un capturador de pantalla con muchísimas más opciones que el capturador por defecto de Ubuntu. Entre las características a destacar de Shutter caben mencionar las siguientes:
++ Captura escritorio entero.
++ Captura de ventanas independientes.
++ Captura de zona a selección libre.
++ Capturar página web completa.
++ Capaz de capturar desplegables y menús contextuales.
++ Opción para capturar el texto de ayuda, como el que aparece cuando pasamos el ratón por encima de un icono.
+
+```
+sudo apt-get install shutter
+```
+
+##### Kazam.
+Es un programa que te permite grabar, en un archivo de vídeo, la acción de tu Escritorio (pantalla).
+```
+sudo apt-get install kazam
+```
 
 ### La WIKI misma.
 Parece una pavada pero perdí bastante tiempo en poder hacerme de la wiki. Pensaba que cuando uno clonaba un repositorio, también clonaba la wiki de este; pero no es así y de la misma forma que hicimos una bifurcación del repositorio, tuvimos que hacer una bifurcación de la wiki del repositorio.
