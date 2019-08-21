@@ -1,7 +1,7 @@
 Esta pagina la voy a dedicar para guardar algunas de las cosas con las que trabaje para la construcción de la wiki.
 
 ### Markdown
-Casi todo lo que está en [github](https://es.wikipedia.org/wiki/GitHub) esta en [Markdown](https://es.wikipedia.org/wiki/Markdown) y para trabajar con el use [este machete](https://github.github.com/gfm/) de sus convenciones.
+Casi toda la documentación que está en [github](https://es.wikipedia.org/wiki/GitHub) esta desarrollada en [Markdown](https://es.wikipedia.org/wiki/Markdown). No es algo particularmente difícil, es solo algo mas que hay que aprender. Es una buena forma de aprender a manejar repositorios de formar sencilla, pues uso hace tantas ediciones que con esa practica va aprendiendo. Para tener una vida mas sencilla usé [este machete](https://github.github.com/gfm/) de las convenciones.
 
 ### Documentación.
 #### Referencias.
