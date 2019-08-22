@@ -15,7 +15,7 @@ https://github.com/writethedocs/www/blob/master/docs/guide/writing/beginners-gui
 
 #### Herramientas.
 ##### Shutter.
-Es un capturador de pantalla con muchísimas más opciones que el capturador por defecto de Ubuntu. Entre las características a destacar de Shutter caben mencionar las siguientes:
+Es un aplicación de captura de pantalla con muchísimas más opciones que el que viene por defecto de Ubuntu. Entre las características a destacar de Shutter caben mencionar las siguientes:
 + Captura escritorio entero.
 + Captura de ventanas independientes.
 + Captura de zona a selección libre.
