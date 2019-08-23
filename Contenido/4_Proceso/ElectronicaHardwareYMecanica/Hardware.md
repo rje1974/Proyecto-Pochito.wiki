@@ -1,3 +1,3 @@
-![]( https://raw.githubusercontent.com/ros-agriculture/ros-agriculture.github.io/master/media/wiring%20start.jpg)
-Hardware Components:
-
+La "electrónica" del proyecto esta formada por las siguientes partes:
++ La Raspberry
++ La Cytron.
