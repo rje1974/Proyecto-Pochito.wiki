@@ -127,10 +127,13 @@ No fue nada sencilla la instalacion. La mayoria de la informacion y ajuste lo sa
 
 ### platformIO.
 Para subir un programa a la teensy desde la RPi usamos PlatformIO y lo instalamos así:
+
 ```
 pip install -U platformio
 ```
+
 El archivo de configuracion esta en la RPi en el directorio
+
 ```
 ~/firmware/platform.io
 ```
@@ -140,7 +143,7 @@ Para subir el programa este necesita esta en:
 ```
 y despues ejecutamos:
 ```
-~/firmware$ platformio run --target upload
+~/firmware$ sudo platformio run --target upload
 ```
 
 
