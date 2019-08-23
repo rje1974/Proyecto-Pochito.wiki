@@ -24,6 +24,12 @@ sudo apt-get install balena-etcher-electron
 ### ubuntu vrs 16.04.
 La descargue desde la pagina y en formato torrent. Personalmente me da mas garantías de que no este corrupta y entrar en un loop de quemado de imágenes equivocadas. Balena hace el chequeo del hash así que estaríamos "seguros".
 
+### Terminator.
+Como vamos a correr muchas ventanas de terminal a la vez, el terminal básico de ubuntu no nos va a andar. Es por esto que instalamos Terminator.
+```
+sudo apt install terminator
+```
+
 ### Atom.
 Lo poco que sé, lo aprendí en el.
 ```
@@ -113,10 +119,30 @@ chmod +x TeensyduinoInstall.linux64
 ```
 
 ### Prueba.
+
 Una vez terminado y para ver que tenemos todo OK, vamos a hacer una prueba básica haciendo que parpadee un led. Esto esta pendiente de documentar pero tengo algunas capturas de pantallas que estan un poco sucias.
 
 ### Observaciones.
 No fue nada sencilla la instalacion. La mayoria de la informacion y ajuste lo saque de esta pagina. https://baheyeldin.com/linux/how-to-install-arduino-ide-and-teensy-on-ubuntu-1604.html
+
+### platformIO.
+Para subir un programa a la teensy desde la RPi usamos PlatformIO y lo instalamos así:
+```
+pip install -U platformio
+```
+El archivo de configuracion esta en la RPi en el directorio
+```
+~/firmware/platform.io
+```
+Para subir el programa este necesita esta en:
+```
+~/firmware/src/main.cpp
+```
+y despues ejecutamos:
+```
+~/firmware$ platformio run --target upload
+```
+
 
 ## zerotier
 ```
