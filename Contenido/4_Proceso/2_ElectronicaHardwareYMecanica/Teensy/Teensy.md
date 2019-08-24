@@ -1,0 +1,68 @@
+La teensy es re BRIOSA. Fue lo que mas problemas nos dio, pero tambien es donde sucede la mayoria de la configuracion. Aca voy a ir tirando muchas de las configuracion y los scripts que trabajamos asi lo organizo duespues.
+
+Flasheado de la teesy
+
+```
+ssh ubuntu@tractor
+```
+
+```
+cd firmware
+```
+
+```
+sudo platformio run --target upload
+```
+
+```
+/usr/local/lib/python2.7/dist-packages/requests/__init__.py:83: RequestsDependencyWarning: Old version of cryptography ([1, 2, 3]) may cause slowdown.
+  warnings.warn(warning, RequestsDependencyWarning)
+Processing teensy31 (platform: teensy; board: teensy31; framework: arduino)
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+/usr/local/lib/python2.7/dist-packages/requests/__init__.py:83: RequestsDependencyWarning: Old version of cryptography ([1, 2, 3]) may cause slowdown.
+  warnings.warn(warning, RequestsDependencyWarning)
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/teensy/teensy31.html
+PLATFORM: Teensy 4.4.0 > Teensy 3.1 / 3.2
+HARDWARE: MK20DX256 72MHz, 64KB RAM, 256KB Flash
+DEBUG: Current (jlink) External (jlink)
+PACKAGES: framework-arduinoteensy 1.147.0 (1.47), tool-teensy 1.21.1, toolchain-gccarmnoneeabi 1.50401.0 (5.4.1)
+LDF: Library Dependency Finder -> http://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 90 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- <TimerOne>
+|-- <ros_lib>
+|   |-- <Ethernet>
+|   |   |-- <SPI> 1.0
+|   |-- <SPI> 1.0
+Compiling .pio/build/teensy31/src/main.cpp.o
+Linking .pio/build/teensy31/firmware.elf
+Building .pio/build/teensy31/firmware.hex
+Checking size .pio/build/teensy31/firmware.elf
+Memory Usage -> http://bit.ly/pio-memory-usage
+DATA:    [=         ]  10.6% (used 6944 bytes from 65536 bytes)
+PROGRAM: [==        ]  20.4% (used 53516 bytes from 262144 bytes)
+Configuring upload protocol...
+AVAILABLE: jlink, teensy-cli, teensy-gui
+CURRENT: upload_protocol = teensy-cli
+Rebooting...
+Uploading .pio/build/teensy31/firmware.hex
+Teensy Loader, Command Line, Version 2.1
+Read ".pio/build/teensy31/firmware.hex": 53528 bytes, 20.4% usage
+Soft reboot performed
+Waiting for Teensy device...
+ (hint: press the reset button)
+Found HalfKay Bootloader
+Read ".pio/build/teensy31/firmware.hex": 53528 bytes, 20.4% usage
+Programming.....................................................
+Booting
+============================================================= [SUCCESS] Took 17.77 seconds =============================================================
+
+*********************************************************************************************************************************************************
+There is a new version 4.0.2 of PlatformIO available.
+Please upgrade it via `platformio upgrade` or `pip install -U platformio` command.
+Changes: https://docs.platformio.org/en/latest/history.html
+*********************************************************************************************************************************************************
+```
