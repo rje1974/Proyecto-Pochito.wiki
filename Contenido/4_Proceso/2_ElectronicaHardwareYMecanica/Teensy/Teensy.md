@@ -1,19 +1,28 @@
 La teensy es re BRIOSA. Fue lo que mas problemas nos dio, pero tambien es donde sucede la mayoria de la configuracion. Aca voy a ir tirando muchas de las configuracion y los scripts que trabajamos asi lo organizo duespues.
 
-Flasheado de la teesy
+### Flasheado de la teesy
+El mismo tiene dos etapas. La incial y la montada. En la inicial lo hacemos desde nuestra CPU y con el programa de arduino y el plugin de teensy para este; pero cuando ya esta montada en el tractor lo podemos hacer por medio de la RPI y para esto fue que instalamos el platformio en ella.
 
 ```
 ssh ubuntu@tractor
 ```
-
+Caemos al directorio **home** de la RPI y hacemos un **ls** para ver que tenemos ahí..
+```
+ls
+```
+Nos deberia arrojar algo parecido a esto..
+```
+Descargas  Documentos  Escritorio  Im??genes  M??sica  Plantillas  P??blico  V??deos  catkin_ws  firmware  joy_setup  main.cpp  software_install.txt
+```
+para poder ejecutar correctamente el platformio, necesitamos esta en el directorio **firmware**..
 ```
 cd firmware
 ```
-
+Estando en el lo ejecutamos con permisos adiministrador..
 ```
 sudo platformio run --target upload
 ```
-
+el proceso nos deberia ir tirando en la cosola algo parecido a los siguiente:
 ```
 /usr/local/lib/python2.7/dist-packages/requests/__init__.py:83: RequestsDependencyWarning: Old version of cryptography ([1, 2, 3]) may cause slowdown.
   warnings.warn(warning, RequestsDependencyWarning)
@@ -66,3 +75,5 @@ Please upgrade it via `platformio upgrade` or `pip install -U platformio` comman
 Changes: https://docs.platformio.org/en/latest/history.html
 *********************************************************************************************************************************************************
 ```
+
+.. y ya está..
