@@ -10,4 +10,10 @@ Estos son nuestros objetivos:
 
 -   **Mejora.** Plantear las mejoras, reformular objetivo y ciclar nuevamente.
 
+y pensamos llevar los mismo siguiendo los valores fundamentales de la ROS Ag que puden parecer una pavada o principistas pero cuando uno esta trabajando con cosas que no sabe las consecuencias que podrian tener es importantes enmarcarse. A contunuacion los detallo y hago un breve analisis:
+-  **Bueno para TODOS los humanos** - Intentar de que cada accion individual que hagamos no va a emperorar el contexto de todos.
+-  **Honestidad y sinceridad** - La mejor forma de predecir ciertamente  el futuro es dar una imagen fideligna del presente. Cero HUMO y la mejor explicacion posible del contexto y resultado.
+-  **Actitud de expedición** - Esto es una aventura y por lo tanto algo que puede fallar. Debemos tomar riesgos calculados, entender que vamos a fallar y aprender de todo eso.
+
+
 [Inicio WIKI](home) &lt; Anterior --- Siguiente > [Hoja de Ruta](Hoja-De-Ruta)
