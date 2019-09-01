@@ -19,4 +19,4 @@ y pensamos llevar los mismo siguiendo los valores fundamentales de la ROS Ag que
 -  **Actitud Expedicionaria** - Esto es una aventura, un viaje que tiene instancias que son en parte desconocidas y por lo tanto algo que puede fallar. Debemos tomar riesgos calculados, entender que algo va a fallar y aprender de todo eso.
 
 
-[Inicio WIKI](home) &lt; Anterior --- Siguiente > [Hoja de Ruta](Hoja-De-Ruta)
+[Inicio WIKI](home) &lt; Anterior --- Siguiente > [Plan De Trabajo](21_Plan De Trabajo)
