@@ -1,4 +1,4 @@
-Para lograr nuestros [objetivos](/Objetivos) necesitamos ser concientes de los [requisitos](/01_Requisitos), tener los [materiales](/02_Materiales) y seguir el siguiente proceso:
+Para lograr nuestros [objetivos](Objetivos) necesitamos ser concientes de los [requisitos](01_Requisitos), tener los [materiales](02_Materiales) y seguir el siguiente proceso:
 
 - [Instalación Software](1_Software_Introduccion).
   - [Básica](1_istalacion_base).
