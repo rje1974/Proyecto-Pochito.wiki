@@ -24,4 +24,5 @@ El plan de trabajo  del proyecto involucra un detalle sencillo de las acciones q
     -   [ ] Informe final. **(En Proceso)**
     -   [ ] Evaluar los pasos a seguir. **(En Proceso)**
 
+
 [Inicio WIKI](home) &lt; Anterior --- Siguiente > [Proceso](Proceso)

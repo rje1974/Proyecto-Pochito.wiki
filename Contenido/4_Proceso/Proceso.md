@@ -18,4 +18,4 @@ Para lograr nuestros [objetivos](Objetivos) necesitamos ser concientes de los [r
 - Implementación.
 
 
-[Inicio WIKI](home) &lt; Anterior --- Siguiente > [Hoja de Ruta](HojaDeRuta)
+[Inicio WIKI](home) < Anterior --- Siguiente > [Hoja de Ruta](HojaDeRuta)
