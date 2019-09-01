@@ -70,7 +70,7 @@ Esta es un lista de los materiales y herramientas fisicas que hacen falta para l
 -   [x] Tarjeta MicroSD Clase 10 de 32 GB. ![MicroSD.]()
 -   [x] Cable LAN (2). ![Cable LAN.]()
 -   [x] [Modulo Relay rele de 8 canales con entrada TTL.](https://www.todomicro.com.ar/arduino/343-modulo-relay-rele-de-8-canales-con-entrada-ttl.html?gclid=Cj0KCQjw2K3rBRDiARIsAOFSW_5N2K0X5L8mf3gycOG5THODpTxv0K7IiOOMLqtr-pyNqEmrOlhy5yEaAlM6EALw_wcB) ![Modulo Relay.]()
--   [x] . ![.]()
+-   [x] [Tacos / Caballetes](https://articulo.mercadolibre.com.ar/MLA-759446631-par-caballete-tripode-plegable-reforzado-auto-camioneta-2-ton-iael-cr-011-_JM?quantity=1#position=18&type=item&tracking_id=f7cd58c3-af5d-40ba-97e6-6c3e8807c58c) ![Tacos.]() o [banco de trabajo.](https://articulo.mercadolibre.com.ar/MLA-703632909-elevador-de-moto-450kg-lusqtoff-lq01108-_JM#reco_item_pos=4&reco_backend=machinalis-v2p&reco_backend_type=low_level&reco_client=vip-v2p&reco_id=2dbe02b2-8a94-4b4d-b748-426eae1cd010) ![Banco de trabajo.]()
 -   [x] . ![.]()
 -   [x] . ![.]()
 -   [x] . ![.]()
