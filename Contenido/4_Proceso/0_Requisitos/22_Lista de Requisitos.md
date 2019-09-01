@@ -5,7 +5,7 @@
     2. - [ ] Ver los tutoriales de ROS [Ver 1](http://wiki.ros.org/ROS/Tutorials/) [Ver 2](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&index=1  )
     2. - [ ] Simulación.
         - [X]  [Instalar Turtlesim y Stage](http://wiki.ros.org/action/show/turtlebot/Tutorials/indigo/Turtlebot%20Installation?action=show&redirect=turtlebot%2FTutorials%2Findigo%2FInstallation) con gamepad en una laptop. (Opcional)
-        - [ ] Instalar Turtlebot en una laptop.(Opcional):  
+        - [ ] Instalar Turtlebot en una laptop.(Opcional):
         - [ ] [Instalar lawn_tractor simulator, modelaje y testeo de navegacion 2d para autos](https://github.com/ros-agriculture/ros_lawn_tractor#local-install).
     3. - [ ] Pruebas de manejo y navegación.
         1. - [ ] Prueba de manejo usando gamepad (xbox360 ?) en Stage.
@@ -23,10 +23,10 @@
     - [ ] Cargar Teensy  con el codigo y probar el controlador del motor.
     - [ ] Probar motor.
   2. - [ ] [Probar el potenciómetro de prueba usado para medir el angulo de giro de la direccion](https://github.com/ros-agriculture/ros_lawn_tractor/wiki/Steering-Motor-Controller#steer-angle-sensor)
-  2. - [ ] Probar controlar el motor usando comandos twist (..?)			
+  2. - [ ] Probar controlar el motor usando comandos twist (..?)
   2. - [ ] Poner orden para GPS, IMU y herramientas relacionadas.
   2. - [ ] Probar funcionamiento, la conectividad y los paquetes inclueyento la localizacion del robot.
-2. - [ ] En prueba alterna de vehiculo, logear el archivo ROS bag		
+2. - [ ] En prueba alterna de vehiculo, logear el archivo ROS bag
 
 
 
@@ -35,19 +35,19 @@
 2. - [ ] Mecánica 1.
   1. - [ ] Fabricar los topes para el motor de dirección, los sensores odometricos y el sensor de angulo de dirección.
   2. - [ ] Fabricar los topes para el motor de dirección.
-  2. - [ ] Fabricar el encastre para el sensor de angulo.			
-  2. - [ ] Probar controlar los ocho canales de relay desde la RPi.		
+  2. - [ ] Fabricar el encastre para el sensor de angulo.
+  2. - [ ] Probar controlar los ocho canales de relay desde la RPi.
   2. - [ ] Instalar el motor de dirección.
   2. - [ ] Instalar el sensor de ángulo.
   2. - [ ] Instalar el actuador del control de transimision.
 2. - [ ] Pruebas 1.
   1. - [ ] Probar el control de columna de dirección.
   2. - [ ] Probar el control de la transmisión.
-  2. - [ ] Ordenar el equipacmiento para capturar la odometría.			
+  2. - [ ] Ordenar el equipacmiento para capturar la odometría.
   2. - [ ] Instalar el equipo de captura de información odométrica.
   2. - [ ] Probar recolección del sensor de velocidad de rueda / odometría.
 2 - [ ] Mecánica 2
-  2. - [ ] Hacer el cableado de las plaquetas e entrono.			
+  2. - [ ] Hacer el cableado de las plaquetas e entrono.
   2. - [ ] Instalar estop.
   2. - [ ] Instalar el tanque de combustible, baeria y la valvula de control de combustible.
 2. - [ ] Pruebas 2.

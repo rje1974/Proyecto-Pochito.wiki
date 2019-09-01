@@ -1,29 +1,27 @@
-## Plan de trabajo.
+## Plan de trabajo. 01/09/19
 
-El plan de trabajo  del proyecto en versión detallada y con el cual se "planifico", la version corta esta [aquí](https://github.com/rje1974/ros_lawn_tractor#plan-de-trabajo). Recuerde que esto se va elaborando sobre la marcha, principalmente "porque esta sucediendo". El proyecto organizativamente y cronológicamente gira entorno a la visita de Droter a Argentina y esta se da entre el viernes 16 de agosto de 2019 y el 25 de agosto de 2019.
+El plan de trabajo  del proyecto involucra un detalle sencillo de las acciones que se llevaron a cabo y se cambio varias veces pues se fue elaborando sobre la marcha. El proyecto organizativamente y cronológicamente principalmente giró entorno a la visita de Droter a Argentina; pero despues se produjo la apropiacion total del mismo por el capitulo local. Como fecha de incio tomamos el viernes 16 de agosto de 2019 y hoy mismo seguimos trabajando.
 
--   [x] Planear el proyecto. **(En desarrollo 95 %)**
+-   [x] Planificación Proyecto. **(Finalizado)**
 
-    -   [x] Esto y no va a estar terminado hasta el final.
-    -   [x] Organizar el [flujo del proyecto](<>) con [draw.io](https://www.draw.io).(Abandonado)
-
--   [x] Organizar el viaje del Sr. Droter. **(Finalizado)**
+-   [x] Organización viaje del Sr. Droter. **(Finalizado)**
 
 -   [x] Armado plataforma de trabajo. **(Finalizado)**
 
--   [x] Comunicación del proyecto.**(Finalizado)**
+-   [x] Comunicación del proyecto. **(Finalizado)**
 
--   [ ] Imagen.**(Pendiente)**
+-   [x] Lista de materiales y tareas. **(Finalizado)**
 
-    -   [ ] Logo.
-    -   [ ] [Branding](https://es.wikipedia.org/wiki/Branding).
+-   [x] Plan de trabajo. **(Finalizado)**
 
--   [ ] Lista de materiales.**(Finalizado)**
+-   [x] Desarrollo del Prototipo. **(Finalizado)**
 
+-   [ ] Caso de uso del prototipo. **(En Proceso)**
 
--   [ ] Prototipo presentación.
-    -   [ ] Creación de QRs en sticker sobre las partes y piezas que linkean todo.
-    -   [ ] Analizar lo sucedido.
-    -   [ ] Análisis del trabajo.
-    -   [ ] Informe final
-    -   [ ] Evaluar los pasos a seguir.
+-   [ ] Finalización. **(En Proceso)**
+    -   [ ] Analizar lo sucedido.  **(En Proceso)**
+    -   [ ] Cerrar version. **(En Proceso)**
+    -   [ ] Informe final. **(En Proceso)**
+    -   [ ] Evaluar los pasos a seguir. **(En Proceso)**
+
+[Inicio WIKI](home) &lt; Anterior --- Siguiente > [Proceso](Proceso)
