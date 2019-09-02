@@ -10,3 +10,8 @@ Bienvenidos a la wiki del [Proyecto Pochito](https://github.com/rje1974/ros_lawn
 4.  [Proceso](https://github.com/rje1974/ros_lawn_tractor/wiki/Proceso).
 
 [Inicio](https://github.com/rje1974/Proyecto-Pochito) &lt; Anterior --- Siguiente > [Objetivos](https://github.com/rje1974/ros_lawn_tractor/wiki/Objetivos)
+
+1. [Objetivos](Objetivos).
+2. [Plan de trabajo](21_Plan-De-Trabajo).
+3. [Proceso](Proceso).
+4. [Conclusiones](Conclusiones)
