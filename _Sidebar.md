@@ -1,6 +1,6 @@
 + [Inicio.](./home)
 + [Objetivos](./Objetivos).
-+ [Plan de trabajo](./21_Plan-De-Trabajo-Proyecto).
++ [Plan de trabajo](21_Plan-De-Trabajo).
 + [Calendario](./Hoja-De-Ruta).
 + [Proceso](./Proceso).
   * [Software.](./1_instalacion_base)
