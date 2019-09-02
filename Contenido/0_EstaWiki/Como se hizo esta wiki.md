@@ -89,6 +89,9 @@ github-wiki-sidebar --git-push
 
 Con esto subimos desde nuestro repositorio local a github la herramienta. Es por esto que debemos estar en el raíz en nuestro disco del repositorio sobre el que vamos a trabajar.
 
+### Convenciones
+Acentos. Evite el uso de acentos en el nombre de los directorios y archivos. Obvio que me puedo haber comido alguno..
+
 ### Diagramas de Flujo
 
 Use como herramienta [draw.io](https://draw.io) y me fue muy útil [este machete](https://www.breezetree.com/images/flow-chart-symbols.png) que explica las convenciones de los [diagramas de flujo](https://es.wikipedia.org/wiki/Diagrama_de_flujo).
