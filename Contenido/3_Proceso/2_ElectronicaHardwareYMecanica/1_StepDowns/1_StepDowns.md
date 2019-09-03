@@ -1,6 +1,6 @@
 ### StepDowns
 
-Los Step Down tienen como funcion bajar el voltaje a lo que necesitamos. Recibimos de la bateria un voltaje de 12v y con este lo llevamos a 7 o 5 o 3. En esta instalacion hay de tres tipos:
+Los [Step Down](https://es.wikipedia.org/wiki/Convertidor_Buck) tienen como funcion bajar el voltaje a lo que necesitamos. Recibimos de la bateria un voltaje de 12v y con este lo llevamos a 7 o 5 o 3. En esta instalacion hay de tres tipos:
 
 -   Configuracion a 5. Destinado al manejo de .
 -   Configuracion a 3. Destinado al manejo de .
