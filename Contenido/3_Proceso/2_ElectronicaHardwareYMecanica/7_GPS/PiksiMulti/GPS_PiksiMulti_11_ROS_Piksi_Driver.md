@@ -1,2 +1,28 @@
-Aquí la configuracion.
-https://support.swiftnav.com/customer/en/portal/articles/2924342-using-ros-with-swift-navigation-gnss-devices
+[Aquí la instalación](https://support.swiftnav.com/customer/en/portal/articles/2924342-using-ros-with-swift-navigation-gnss-devices) y la configuración como la recomienda swiftnav para el driver. Usted deberia probar esta y si falla como me sucecio a mí, a continuacion hay un metodo para safar. No fue nada sencillo la configuracion del piski, en parte porque empece a tener que utilizar muchos de los comando de ROS y eran "TODO NOVEDAD". Lamentablemente no encontre una solucion clara en la pagina y entre en un ciclo de desesperacion y angustia, de esos en los cuales no sabes ni siquiera que hiciste para que ande. "Creo" y no tengo muy en claro porque, el problema era PIP y sus versiones, pues buscando errores similares al mio llegue a esta página y use algunas de las soluciones que pantean ahi y las resumo de la mejor forma posible a continuacion en un solo script para ahorranos el problema.
+
+      ~/$ cd catkin_ws
+
+Hacemos un padre nuestro.
+
+      ~/catkin_ws$ sudo apt update && sudo apt upgrade -y
+
+y entramos en la parte controvercial, volando la instalación que tenemos de pip...
+
+    ~/catkin_ws$ sudo apt-get remove python-pip
+
+reinstalamos por medio de easy_install..
+
+    ~/catkin_ws$ sudo easy_install pip
+    ~/catkin_ws$ sudo ln -s /usr/local/bin/pip /usr/bin/pip
+    ~/catkin_ws$ sudo -H pip install --upgrade pip tox virtualenv empy
+    ~/catkin_ws$ sudo apt-get install python-pip python-tox pandoc
+
+Vamos al directorio del entorno
+
+    ~/catkin_ws$ cd /catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install
+    ~/catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install$ ./install_piksi_multi.sh
+    ~/catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install$ cd ./home/pi/catkin_ws
+    ~/catkin_ws$ source devel/setup.bash
+    ~/catkin_ws$ catkin build
+    ~/catkin_ws$ catkin build
+    ~/catkin_ws$ source devel/setup.bash
