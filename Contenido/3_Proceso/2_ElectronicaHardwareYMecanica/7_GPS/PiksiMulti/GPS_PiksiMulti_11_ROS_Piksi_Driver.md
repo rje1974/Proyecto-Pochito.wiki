@@ -23,6 +23,5 @@ Vamos al directorio del entorno
     ~/catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install$ ./install_piksi_multi.sh
     ~/catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install$ cd ./home/pi/catkin_ws
     ~/catkin_ws$ source devel/setup.bash
-    ~/catkin_ws$ catkin build
-    ~/catkin_ws$ catkin build
+    ~/catkin_ws$ catkin build --pkg piksi_rtk_msgs
     ~/catkin_ws$ source devel/setup.bash
