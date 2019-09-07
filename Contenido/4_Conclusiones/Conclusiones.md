@@ -1,5 +1,15 @@
 ### Analisis objetivos.
 
+
+### Comentarios generales.
+
+-  Dificultad. Me encontre con problemas que no esperaba.
+  - La configuracion del GPS tomo casi el mismo tiempo que todo lo demas.
+  - La distribucion electrica tomo mas tiempo.
+  - El ruido de las señales, no fue un tema menor.
+  - Dimensionamiento. Como que las cosas no estan correctamente dimensionadas. O falta mas bateria o falta mejor manejo de los aceleradores
+  - 
+
 ### Mejoras.
 
 -   Sentido. El tractor solo se podia desplazar en un sentido pues el largo del actuador es inferior al necesario para incorporar las tres opciones: Neutro, Marcha adelante y Marcha atras. Por esto se decidio solo que navegara hacia adelante y tuviera neutro.

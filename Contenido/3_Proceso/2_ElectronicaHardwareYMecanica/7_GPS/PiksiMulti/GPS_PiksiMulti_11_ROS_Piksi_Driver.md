@@ -1,4 +1,4 @@
-[Aquí la instalación](https://support.swiftnav.com/customer/en/portal/articles/2924342-using-ros-with-swift-navigation-gnss-devices) y la configuración como la recomienda swiftnav para el driver. Usted deberia probar esta y si falla como me sucecio a mí, a continuacion hay un metodo para safar. No fue nada sencillo la configuracion del piski, en parte porque empece a tener que utilizar muchos de los comando de ROS y eran "TODO NOVEDAD". Lamentablemente no encontre una solucion clara en la pagina y entre en un ciclo de desesperacion y angustia, de esos en los cuales no sabes ni siquiera que hiciste para que ande. "Creo" y no tengo muy en claro porque, el problema era PIP y sus versiones, pues buscando errores similares al mio llegue a esta página y use algunas de las soluciones que pantean ahi y las resumo de la mejor forma posible a continuacion en un solo script para ahorranos el problema.
+[Aquí la instalación](https://support.swiftnav.com/customer/en/portal/articles/2924342-using-ros-with-swift-navigation-gnss-devices) y la configuración como la recomienda swiftnav para el driver. Usted deberia probar esta y si falla como me sucecio a mí, a continuacion hay un metodo para safar. No fue nada sencillo la configuracion del piski, en parte porque empece a tener que utilizar muchos de los comando de ROS y eran "TODO NOVEDAD". Lamentablemente no encontre una solucion clara en la página, entre en un ciclo de desesperacion y angustia, de esos en los cuales no sabes ni siquiera que hiciste para que ande. "Creo" y no tengo muy en claro porque, el problema era PIP y sus versiones, pues buscando errores similares al mio llegue a esta página y use algunas de las soluciones que pantean ahi y las resumo de la mejor forma posible a continuacion en un solo script para ahorranos el problema.
 
       ~/$ cd catkin_ws
 
@@ -8,7 +8,7 @@ Hacemos un padre nuestro.
 
 y entramos en la parte controvercial, volando la instalación que tenemos de pip...
 
-    ~/catkin_ws$ sudo apt-get remove python-pip
+    ~/catkin_ws$ sudo apt remove python-pip -y
 
 reinstalamos por medio de easy_install..
 
@@ -19,9 +19,9 @@ reinstalamos por medio de easy_install..
 
 Vamos al directorio del entorno
 
-    ~/catkin_ws$ cd /catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install
+    ~/catkin_ws$ cd src/ethz_piksi_ros/piksi_multi_rtk_ros/install
     ~/catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install$ ./install_piksi_multi.sh
-    ~/catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install$ cd ./home/pi/catkin_ws
+    ~/catkin_ws/src/ethz_piksi_ros/piksi_multi_rtk_ros/install$ cd home/ubuntu/catkin_ws
     ~/catkin_ws$ source devel/setup.bash
     ~/catkin_ws$ catkin build --pkg piksi_rtk_msgs
     ~/catkin_ws$ catkin build
