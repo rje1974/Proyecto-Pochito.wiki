@@ -133,3 +133,9 @@ Agregamos nuestra base a la red.
 Algunas herramientas utiles.
 
     sudo apt-get install realpath 
+
+rqt_graph pide las siguiente libreria de python
+
+    pip install pydot
+    
+    pip install lz4
