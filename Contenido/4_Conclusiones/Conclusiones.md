@@ -20,4 +20,8 @@
 -   Cablerio.
 -   Presentación.
 -   Potenciometro dirección.
--
+
+
+Lecturas.
+- https://hackaday.com/2019/09/12/these-tips-make-assembling-a-few-hundred-pcbs-easier/
+- https://spun.io/2018/12/15/lessons-from-running-a-small-scale-electronics-factory-in-my-guest-bedroom-part-1-design/

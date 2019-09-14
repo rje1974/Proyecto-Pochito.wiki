@@ -134,6 +134,8 @@ Algunas herramientas utiles.
 
     sudo apt-get install realpath
 
+    sudo apt-get install locate
+
 rqt_graph pide las siguiente libreria de python
 
     pip install pydot
