@@ -18,6 +18,7 @@
 -   Diagrama eléctrico. Uno de los problemas es los stepsdown que diria que son poco potentes y no estan adecuados al producto final. Como el caso del actuador que quedo con uno de tres y deberia haber usado unos como minimo de cinco.
 -   GPS Instalación. Se uso una configuraccion serial. El Piksi ofrece la posibilidad de ser usado por medio de interfaz de red, pues tiene un puerto LAN. Creo que esa configuracion seria mucho mas practica. liberando el puerto usb de la rpi. emitiendo por red y permitiendo que todos puedn escuchar.Separando la conecion del equipo de la caja principal.
 -   Cablerio.
+  - https://www.nextpcb.com/
 -   Presentación.
 -   Potenciometro dirección.
 
