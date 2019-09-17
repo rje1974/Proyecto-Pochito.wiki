@@ -89,6 +89,11 @@ github-wiki-sidebar --git-push
 
 Con esto subimos desde nuestro repositorio local a github la herramienta. Es por esto que debemos estar en el raíz en nuestro disco del repositorio sobre el que vamos a trabajar.
 
+### Git Large File Storage (LFS)
+Reemplaza archivos pesados como audio, vídeos, conjuntos de datos y graficos; con text pointers dentro de Git, mientras guarda los contenidos de los archivos en un servidor remoto como GitHub.com or GitHub Enterprise.
+
+https://git-lfs.github.com/
+
 ### Convenciones
 Acentos. Evite el uso de acentos en el nombre de los directorios y archivos. Obvio que me puedo haber comido alguno..
 
