@@ -1,4 +1,4 @@
-Para lograr nuestros [objetivos](Objetivos) necesitamos ser concientes de los [requisitos](01_Requisitos), tener los [materiales](02_Materiales) y seguir el siguiente proceso:
+El siguiente es un detalles de los procesos necesarios para lograr nuestros [objetivos](Objetivos). Para esto hay [requisitos](01_Requisitos), [materiales](02_Materiales) y seguir el siguiente proceso:
 
 - [Instalación Software](1_Software_Introduccion).
   - [Básica](1_instalacion_base).
@@ -18,4 +18,4 @@ Para lograr nuestros [objetivos](Objetivos) necesitamos ser concientes de los [r
 - Implementación.
 
 
-[Inicio WIKI](home) < Anterior --- Siguiente > [Hoja de Ruta](HojaDeRuta)
+[Inicio WIKI](home) < Anterior --- Siguiente > [Requisitos](01_Requisitos)

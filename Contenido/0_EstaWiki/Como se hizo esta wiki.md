@@ -94,6 +94,9 @@ Reemplaza archivos pesados como audio, vídeos, conjuntos de datos y graficos; c
 
 https://git-lfs.github.com/
 
+### Cuadraditos
+De aca se hacen los cuadraditos de la presentacion. https://shields.io/
+
 ### Convenciones
 Acentos. Evite el uso de acentos en el nombre de los directorios y archivos. Obvio que me puedo haber comido alguno..
 

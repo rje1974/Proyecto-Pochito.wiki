@@ -1,6 +1,6 @@
 ## Plan de trabajo. 01/09/19
 
-El plan de trabajo  del proyecto involucra un detalle sencillo de las acciones que se llevaron a cabo y se cambio varias veces pues se fue elaborando sobre la marcha. El proyecto organizativamente y cronológicamente principalmente giró entorno a la visita de Droter a Argentina; pero despues se produjo la apropiacion total del mismo por el capitulo local. Como fecha de incio tomamos el viernes 16 de agosto de 2019 y hoy mismo seguimos trabajando.
+Este plan de trabajo  del proyecto, involucra un detalle sencillo de las acciones que se llevaron a cabo, las cuales se cambiaron varias veces sobre la marcha. Como fecha de incio tomamos el viernes 16 de agosto de 2019 y hoy mismo (17/09/2019) seguimos trabajando. Detalle:
 
 -   [x] Planificación Proyecto. **(Finalizado)**
 

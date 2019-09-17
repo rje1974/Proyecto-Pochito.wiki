@@ -12,11 +12,10 @@ Estos son nuestros objetivos:
 
 -   **Mejora.** Plantear las mejoras, reformular objetivo y ciclar nuevamente.
 
-y pensamos llevar los mismo siguiendo los valores fundamentales de la ROS Ag que creo son muy asertados y mas cuando uno esta trabajando con cosas de las cuales no sabe la totalidad de las consecuencias que podrian tener. A contunuacion los detallo y hago un breve analisis:
+Nos enmarcamos en la visión y valores de la ROS Ag:
 
--  **Bueno para TODOS** - Buscar no producir daño y siempre preguntarnos si estamos razonablemente seguros que cada accion que tomamos, no va a empeorar las cosas ?
--  **Filosofia de la verdad** - La mejor forma de predecir ciertamente  el futuro, es dando una imagen fideligna del presente. Cero HUMO y la mejor explicacion posible del plan de trabo, el contexto y los resultados.
--  **Actitud Expedicionaria** - Esto es una aventura, un viaje que tiene instancias que son en parte desconocidas y por lo tanto algo que puede fallar. Debemos tomar riesgos calculados, entender que algo va a fallar y aprender de todo eso.
-
+-   **Bueno para TODOS** - Pensar y re pensar en las consecuencias de cada accion, no dañar el entorno y los participantes. La prioridad son las personas y siempre preguntarnos si el resultado de nuestras acciones va a ser positivo para todas ellas.
+-   **Filosofia de la verdad** - La mejor forma de predecir de forma cierta el futuro, es dando una imagen fideligna del presente. Si no anda, no anda; si anduvo y no sabemos porque, lo decimos. Cero HUMO y la mejor explicacion posible del plan de trabo, el contexto y los resultados; y si no la hay, explicar que nó.
+-   **Actitud Expedicionaria** - Esto es una aventura, un viaje de circustancias en parte desconocidas y por lo tanto algo que puede fallar. Debemos tomar una actitud positiva, de experimentacion, tomar riesgos calculados, entender que algo va a fallar y aprender de todo eso.
 
 [Inicio WIKI](home) &lt; Anterior --- Siguiente > [Plan De Trabajo](21_Plan-De-Trabajo)
