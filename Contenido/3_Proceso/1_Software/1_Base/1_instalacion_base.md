@@ -1,6 +1,6 @@
 Esta es una lista del software que vamos a instalar y esta ordenada en su uso.
 
-### BalenaEtcher.
+## BalenaEtcher.
 
 Lo pongo primero porque, si vamos a arrancar de cero tenemos que descargar y quemar la imagen de ubuntu para poder instalar la misma. Por esto siempre es muy IMPORTANTE tener una buena herramienta para quemar imágenes, ya sea en disco o en memorias sd.
 
@@ -18,17 +18,17 @@ Actualizamos e instalamos:
 
     sudo apt-get install balena-etcher-electron
 
-### ubuntu vrs 16.04.
+## ubuntu vrs 16.04. para la base
 
-La descargue desde la pagina y en formato torrent. Personalmente me da mas garantías de que no este corrupta y entrar en un loop de quemado de imágenes equivocadas. Balena hace el chequeo del hash así que estaríamos "seguros".
+Si bien para el robot hay una imagen especifica, para la base no. Usted podria usar un Ubuntu virtualizado dentro de w10 o instalar ubuntu en su máquina. Hay varias formas de virtualizar, pero las mas efectivas son [la que recomienda ubuntu](https://www.genbeta.com/paso-a-paso/esta-forma-rapida-sencilla-crear-maquina-virtual-ubuntu-dentro-windows-10) o [la que recomienda microsoft](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Si Usted prefiere instalar el SO directamente, le  recomendamos que descargue el torrent y la baje así, pues personalmente me da más garantías de que no este corrupta, cosa que me ha pasado varias veces y entrar en un loop de quemado de imágenes equivocadas, es tremendamente desgastante. Balena hace el chequeo del hash así que estaríamos "seguros" y no deberia omitir ese paso.
 
-### Terminator.
+## Terminator.
 
-Como vamos a correr muchas ventanas de terminal a la vez, el terminal básico de ubuntu no nos va a andar. Es por esto que instalamos Terminator.
+ROS y Terminator van de la mano. Vamos a correr muchas ventanas de terminal a la vez y el terminal básico de ubuntu no es lo mismo que Terminator.
 
     sudo apt install terminator
 
-### Atom.
+## Atom.
 
 Lo poco que sé, lo aprendí en el.
 
@@ -38,7 +38,7 @@ Lo poco que sé, lo aprendí en el.
 
     sudo apt-get install atom
 
-### VisualCode.
+## VisualCode.
 
 Es muy similar a atom pero la diferencia principal es que tiene un plugin para ROS.
 
