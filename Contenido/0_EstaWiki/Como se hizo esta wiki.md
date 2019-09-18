@@ -103,3 +103,7 @@ Acentos. Evite el uso de acentos en el nombre de los directorios y archivos. Obv
 ### Diagramas de Flujo
 
 Use como herramienta [draw.io](https://draw.io) y me fue muy útil [este machete](https://www.breezetree.com/images/flow-chart-symbols.png) que explica las convenciones de los [diagramas de flujo](https://es.wikipedia.org/wiki/Diagrama_de_flujo).
+
+### Manual
+Una idea que teniamos era salir con un manual de la wiki. Una lectura compilada en un documento. Acá hay algunas herramientas como para lograr algo de eso.
+[1](https://medium.com/@yakivmospan/did-you-ever-try-to-convert-github-wiki-in-pdf-c3078538bf12) [2](https://github.com/jobisoft/wikidoc) y [3](https://github.com/yakivmospan/github-wikito-converter)
