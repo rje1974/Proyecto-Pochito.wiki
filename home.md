@@ -11,4 +11,4 @@ A modo de que todo le resulte mas sencillo le recomendamos leer la misma en este
 3.  [Proceso](Proceso).
 4.  [Conclusiones](Conclusiones)
 
-[Inicio](https://github.com/rje1974/Proyecto-Pochito) <  Anterior --- Siguiente > [Objetivos](Objetivos)
+[Inicio](https://github.com/rje1974/Proyecto-Pochito) &lt;  Anterior --- Siguiente > [Objetivos](Objetivos)
