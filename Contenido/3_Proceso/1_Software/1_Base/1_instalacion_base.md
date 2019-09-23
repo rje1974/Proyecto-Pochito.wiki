@@ -132,9 +132,17 @@ Agregamos nuestra base a la red.
 
 Algunas herramientas utiles.
 
+### Realpath
+Es una gran herramienta para la cli. La usamos para sacar la ubicacion de los archivos, muchas veces hay algun "espacio" en el nombre del directorio o un ascento.
+
     sudo apt-get install realpath
 
+### Locate
+Para buscar archivos en la consola. El segundo comando es para contruir la base de datos que en el caso de que no la construye.
+
     sudo apt-get install locate
+
+    sudo updatedb
 
 rqt_graph pide las siguiente libreria de python
 

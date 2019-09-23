@@ -1,3 +1,9 @@
+Docker
+
+
+
+
+
 ### Instalando ROS.
 Comenzamos descargando [rosme](https://github.com/linorobot/rosme) que es un script que permite la instalación de forma automática de todos los paquetenes necesarios
 para el correcto funcionamiento de ROS.
