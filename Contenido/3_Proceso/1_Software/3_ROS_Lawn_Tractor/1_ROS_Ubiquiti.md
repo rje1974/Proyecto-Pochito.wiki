@@ -144,3 +144,6 @@ launch-prefix="$(find foo)/kickstart"
 
 This will coax roslaunch into executing the kickstart script with the real node launch command line as parameters. The script performs the service call and executes the remainder of the command line, thus launching the node.
 The --wait parameter ensures that the service is actually available, and the ampersand at the end of the rosservice line runs the call in the background, so the node launch will not be delayed.
+
+
+No esta terminado porque tambien istale un servidor NTP para resolver el tema del "tiempo" en la RPI.

@@ -69,7 +69,7 @@ roslaunch lawn_tractor_sim lawn_tractor_sim.launch
 ```
 
 ## Simulación en la nube
-Tutorial sobre utilizacion del simulador de la cortadora de pasto: https://www.loom.com/share/c9868920819a466d827d522a2aa76c8e  
+Tutorial sobre utilizacion del simulador de la cortadora de pasto: https://www.loom.com/share/c9868920819a466d827d522a2aa76c8e
 Archivo ROSJect con el simulador ya cargado:  http://www.rosject.io/l/8e95478/
 
 ## Como usar el simulador?

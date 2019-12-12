@@ -1,4 +1,4 @@
-Docker
+Y aparecio Docker y cambio todo.. Lo de abajo es viejo porque ahora como todo es "DOCKER" ya armamos una imagen.
 
 
 
