@@ -23,6 +23,9 @@
 -   Potenciometro dirección.
 
 
-Lecturas.
+### Lecturas.
 - https://hackaday.com/2019/09/12/these-tips-make-assembling-a-few-hundred-pcbs-easier/
 - https://spun.io/2018/12/15/lessons-from-running-a-small-scale-electronics-factory-in-my-guest-bedroom-part-1-design/
+
+### Glosario.
+**IMU.** Una unidad de medición inercial o IMU (del inglés inertial measurement unit), es un dispositivo electrónico que mide e informa acerca de la velocidad, orientación y fuerzas gravitacionales de un aparato, usando una combinación de acelerómetros y giróscopos. Las unidades de medición inercial son normalmente usadas para maniobrar aviones, incluyendo vehículos aéreos no tripulados, entre muchos otros usos, y además naves espaciales, incluyendo transbordadores, satélites y aterrizadores.
