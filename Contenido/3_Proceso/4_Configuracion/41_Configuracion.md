@@ -5,8 +5,8 @@ La configuracion pre implementación involucra la sintonia gruesa de los scripts
 * [gps_heading.py][de339d46]
 * [nmea_tcp_driver][b8b34be1]
 
-  [8989a83b]: gps_to_pose.launch "/home/rje1974/github/Proyecto-Pochito-WIKI/Contenido/3_Proceso/4_Configuracion/42_gps_to_pose"
-  [247b02c1]: /home/rje1974/github/Proyecto-Pochito-WIKI/Contenido/3_Proceso/4_Configuracion/43_pochito_nav "pochito_nav.launch"
-  [fbd0bac2]: /home/rje1974/github/Proyecto-Pochito-WIKI/Contenido/3_Proceso/4_Configuracion/44_pure_pursuit.md "pure_pursuit"
-  [de339d46]: /home/rje1974/github/Proyecto-Pochito-WIKI/Contenido/3_Proceso/4_Configuracion/45_gps_heading.md "gps_heading"
-  [b8b34be1]: /home/rje1974/github/Proyecto-Pochito-WIKI/Contenido/3_Proceso/4_Configuracion/46_nmea_tcp_driver.md "nmea_tcp_driver"
+  [8989a83b]: gps_to_pose.launch "https://github.com/rje1974/Proyecto-Pochito/wiki/42_gps_to_pose"
+  [247b02c1]: https://github.com/rje1974/Proyecto-Pochito/wiki/43_pochito_nav "pochito_nav.launch"
+  [fbd0bac2]: https://github.com/rje1974/Proyecto-Pochito/wiki/44_pure_pursuit.md "pure_pursuit"
+  [de339d46]: https://github.com/rje1974/Proyecto-Pochito/wiki/45_gps_heading.md "gps_heading"
+  [b8b34be1]: https://github.com/rje1974/Proyecto-Pochito/wiki/46_nmea_tcp_driver.md "nmea_tcp_driver"
