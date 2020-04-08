@@ -96,11 +96,11 @@ Una vez terminada la descarga movemos el archivo de descargas a nuestra carpeta 
 
 ### Prueba.
 
-Una vez terminado y para ver que tenemos todo OK, vamos a hacer una prueba básica haciendo que parpadee un led. Esto esta pendiente de documentar pero tengo algunas capturas de pantallas que estan un poco sucias.
+Una vez terminado y para ver que tenemos todo OK, vamos a hacer una prueba básica haciendo que parpadee un led. Esto esta pendiente de documentar pero tengo algunas capturas de pantallas que están un poco sucias.
 
 ### Observaciones.
 
-No fue nada sencilla la instalacion. La mayoria de la informacion y ajuste lo saque de esta pagina. <https://baheyeldin.com/linux/how-to-install-arduino-ide-and-teensy-on-ubuntu-1604.html>
+No fue nada sencilla la instalación. La mayoría de la información y ajuste lo saque de esta pagina. <https://baheyeldin.com/linux/how-to-install-arduino-ide-and-teensy-on-ubuntu-1604.html>
 
 ### platformIO.
 
