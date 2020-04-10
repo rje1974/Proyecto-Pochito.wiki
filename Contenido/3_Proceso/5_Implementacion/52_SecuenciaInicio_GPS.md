@@ -1,3 +1,5 @@
+# GPS
+
 
 ## Chequeo GPS
 
@@ -85,3 +87,48 @@ y vemos que publica el fix con
     $ rostopic echo /gpsfix
 
 ![gpsfx](http://i.imgur.com/zV3TumW.png)
+
+
+## gps_heading
+
+Para obtener gps_heading o dirección tenemos que arrancar el joystick y mover el tractor como para obtenerla.. Entonces..
+
+primero chequeamos que tengamos bien el script, principalemnte que este mos suscriptos al topico tcpvel
+
+![](http://i.imgur.com/xIdaX6P.png)
+
+Despues ejecutamos
+
+    rosrun pochito gps_heading.py
+
+![](http://i.imgur.com/A4ZfehK.png)
+
+
+Chequemos los topicos que publica y que publica el topico heading
+
+![](http://i.imgur.com/QsIo5nM.png)
+
+
+Vemos que no publica nada.. Por esto tenemos que mover con el control al tractor.. para que enganche el heading o la direccion en la que esta mirando...
+
+##  roslaunch pochito pochito_nav.launch
+1
+![1](http://i.imgur.com/m0KSrW1.png)
+2
+![2](http://i.imgur.com/N26ggc3.png)
+
+### gps_to_pose.launch
+
+![gps_to_pose.launch](http://i.imgur.com/C2Ua8lT.png)
+
+### odom_to_path.py
+/root/catkin_ws/src/ros_lawn_tractor/lawn_tractor_navigation/scripts/odom_to_path.py
+![odom_to_path.py](http://i.imgur.com/ulvtNvc.png)
+
+## rosrun pochito path_publisher.py
+
+![](http://i.imgur.com/Dzm8IQK.png)
+
+## roslaunch pochito pure_pursuit.launch
+
+![roslaunch pochito pure_pursuit.launch](http://i.imgur.com/OKDdIp4.png)
