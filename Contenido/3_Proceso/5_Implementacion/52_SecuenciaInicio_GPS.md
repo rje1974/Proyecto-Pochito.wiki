@@ -132,3 +132,7 @@ Vemos que no publica nada.. Por esto tenemos que mover con el control al tractor
 ## roslaunch pochito pure_pursuit.launch
 
 ![roslaunch pochito pure_pursuit.launch](http://i.imgur.com/OKDdIp4.png)
+
+Lat -35.8855674128
+lon -62.7083575979
+heigth 109.597
