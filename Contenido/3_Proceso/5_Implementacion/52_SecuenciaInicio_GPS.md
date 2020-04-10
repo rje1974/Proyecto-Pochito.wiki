@@ -49,3 +49,39 @@ La cuestión es que tenia mal ubicada la antena y el nodo de corrección. Lo cor
 ![Correcta1](http://i.imgur.com/d3JF7yh.png)
 
 ![Correcta1](http://i.imgur.com/ISEhl5S.png)
+
+Vemos como publica
+
+![Publicacionenservidorweb](http://i.imgur.com/FxBgZru.png)
+
+
+## Driver nmea_tcp_driver
+Instalación
+
+    $ cd ~/catkin_ws/src/
+
+    $ git clone https://github.com/CearLab/nmea_tcp_driver.git
+
+    $ cd ~/catkin_ws
+
+    $ source devel/setup.bash
+
+    $ catkin build
+
+y lo ejecutamos así..
+
+    $ rosrun nmea_tcp_driver nmea_tcp_driver
+
+![Salida](http://i.imgur.com/0VmnkqN.png)
+
+Tira un error pero bueno..
+
+y asi nos quedan los topics..
+
+![topicsnometcp](http://i.imgur.com/6nD3isy.png)
+
+y vemos que publica el fix con
+
+    $ rostopic echo /gpsfix
+
+![gpsfx](http://i.imgur.com/zV3TumW.png)
