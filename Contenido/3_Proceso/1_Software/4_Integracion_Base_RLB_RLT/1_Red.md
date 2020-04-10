@@ -1,5 +1,12 @@
 ### Conectividad.
+
 Durante la primera AgBot que participe, hubo muchisimos problemas de Conectividad. Hoy me doy cuenta de que muchos de ellos son porque ROS es brioso con las redes. La muchos de los problemas que tuve durante las configuraciones fueron en parte por esto, no hay que subestimar la prolijidad en las anotaciones y la recurrencia de chequear detalles tan minimos como estar en la misma red. Para facilitar esto tenemos que tener muy bien configurados los ficheros: [/etc/hostname](http://manpages.ubuntu.com/manpages/bionic/es/man1/hostname.1.html) y [/etc/hosts](http://manpages.ubuntu.com/manpages/bionic/es/man5/hosts.5.html).
+
+
+9/04/2020
+
+![Alto Diagrama Conectividad](https://i.imgur.com/HW7YmhZ.jpg)
+
 
 #### /etc/hostname
 Deben de ser modificador o ordenados en el tractor y en juan (base).
