@@ -1,7 +1,7 @@
-Este es el momento de la verdad. Donde probamos la prueba maxima del desafio.
+Este es el momento de la verdad. Donde probamos la prueba máxima del desafío.
 
 ## Prueba máxima
-Esta consiste en recoorer un circuito que le pre organizamos al robot.
+Esta consiste en recorrer un circuito que le pre organizamos al robot.
 
 
 
