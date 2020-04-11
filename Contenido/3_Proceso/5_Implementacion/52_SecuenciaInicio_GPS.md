@@ -1,48 +1,48 @@
 # GPS
 
-
 ## Chequeo GPS
-
 
 ### GPS Nodo RTK
 
 ![GPS Nodo RTK](http://i.imgur.com/50JPZOY.png)
 
-
 ### GPS Tractor
 
 ![GPS Tractor](http://i.imgur.com/NFRwa9W.png)
 
-
 ### Las dos pantallas a la vez
 
 #### Tracking
+
 ![Tracking](http://i.imgur.com/MfIxzb1.png)
 
-
 #### Solution
+
 ![Solution](http://i.imgur.com/8fps2Jb.png)
 
 #### Baseline
+
 ![Baseline](http://i.imgur.com/8p5wbeI.png)
 
 #### Observations
+
 ![Observations](http://i.imgur.com/3VyUuLa.png)
 
 #### Settings
+
 ![Settings](http://i.imgur.com/Xh1TP1w.png)
 
 #### Update
+
 ![Update](http://i.imgur.com/PVPkw0E.png)
 
 #### Logs
-![Logs](http://i.imgur.com/PVPkw0E.png)
 
+![Logs](http://i.imgur.com/PVPkw0E.png)
 
 y estaba todo mal..
 El FIX TYPE me da RTK FLOAT y deberia dar RTK FIX
 La cuestión es que tenia mal ubicada la antena y el nodo de corrección. Lo corrí y salio andando. Ahora tengo la instalación re precaria pero dando corrección fija..
-
 
 ![Correcta1](http://i.imgur.com/e0JQpYH.png)
 
@@ -56,8 +56,8 @@ Vemos como publica
 
 ![Publicacionenservidorweb](http://i.imgur.com/FxBgZru.png)
 
-
 ## Driver nmea_tcp_driver
+
 Instalación
 
     $ cd ~/catkin_ws/src/
@@ -88,7 +88,6 @@ y vemos que publica el fix con
 
 ![gpsfx](http://i.imgur.com/zV3TumW.png)
 
-
 ## gps_heading
 
 Para obtener gps_heading o dirección tenemos que arrancar el joystick y mover el tractor como para obtenerla.. Entonces..
@@ -103,15 +102,14 @@ Despues ejecutamos
 
 ![](http://i.imgur.com/A4ZfehK.png)
 
-
 Chequemos los topicos que publica y que publica el topico heading
 
 ![](http://i.imgur.com/QsIo5nM.png)
 
-
 Vemos que no publica nada.. Por esto tenemos que mover con el control al tractor.. para que enganche el heading o la direccion en la que esta mirando...
 
-##  roslaunch pochito pochito_nav.launch
+## roslaunch pochito pochito_nav.launch
+
 1
 ![1](http://i.imgur.com/m0KSrW1.png)
 2
@@ -122,6 +120,7 @@ Vemos que no publica nada.. Por esto tenemos que mover con el control al tractor
 ![gps_to_pose.launch](http://i.imgur.com/C2Ua8lT.png)
 
 ### odom_to_path.py
+
 /root/catkin_ws/src/ros_lawn_tractor/lawn_tractor_navigation/scripts/odom_to_path.py
 ![odom_to_path.py](http://i.imgur.com/ulvtNvc.png)
 
