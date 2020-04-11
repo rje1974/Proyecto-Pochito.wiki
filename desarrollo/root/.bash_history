@@ -1201,3 +1201,18 @@ ls
 cd ..
 ls
 exit
+ls
+rm holaestoyvivo_dosveces.txt 
+ls
+exit
+;s
+ls
+cd ..
+ls
+cd catkin_ws/
+ls
+catkin build
+exit
+sudo aptitude update
+sudo aptitude upgrade
+exit
