@@ -135,3 +135,10 @@ Vemos que no publica nada.. Por esto tenemos que mover con el control al tractor
 Lat -35.8855674128
 lon -62.7083575979
 heigth 109.597
+
+
+Rápida
+
+roslaunch pochito joystick.launch
+
+rosrun nmea_tcp_driver nmea_tcp_driver
