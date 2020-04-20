@@ -136,9 +136,64 @@ Lat -35.8855674128
 lon -62.7083575979
 heigth 109.597
 
+19/04/2020
+## Secuencia de inicio nada Rápida y de investigación
 
-Rápida
+abrimos el rqt
 
-roslaunch pochito joystick.launch
+    rqt
 
-rosrun nmea_tcp_driver nmea_tcp_driver
+Nos tira el siguiente error..
+
+    PluginManager._load_plugin() could not load plugin "GpsRtkPlugin": plugin not available
+
+y despues los siguientes..
+
+    libGL error: pci id for fd 11: 1002:15d8, driver (null)
+    libGL error: No driver found
+    libGL error: failed to load driver: (null)
+    libGL error: pci id for fd 11: 1002:15d8, driver (null)
+    pci id for fd 14: 1002:15d8, driver (null)
+    libGL error: failed to create dri screen
+    libGL error: failed to load driver: radeonsi
+
+
+
+Chequemos que topicos tenemos funcionando.
+
+
+root@juan:~/tractor_ws# rostopic list
+/cmd_vel
+/diagnostics
+/joy
+/move_base/cancel
+/move_base/cmd_vel
+/raw_vel
+/rosout
+/rosout_agg
+/teleop/cmd_vel
+
+
+### Tomamos control con el joystick..
+
+    roslaunch pochito joystick.launch
+
+el rostopic list tira esto
+
+/cmd_vel
+/diagnostics
+/joy
+/joy/set_feedback
+/move_base/cancel
+/move_base/cmd_vel
+/raw_vel
+/rosout
+/rosout_agg
+/teleop/cmd_vel
+
+Misteriosamente igual que el anterior...
+
+
+### Inciamo el GPS
+
+    rosrun nmea_tcp_driver nmea_tcp_driver
