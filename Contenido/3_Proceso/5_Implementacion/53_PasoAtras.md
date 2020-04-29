@@ -37,3 +37,12 @@ Abrimos el terminator en el docker
     rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[3.0, 0.0, 0.0]' '[0.0, 0.0, 0.0]'
 
 ![](http://i.imgur.com/YPPJAX4.png)
+
+
+
+![Imgur](https://i.imgur.com/aCP6CvE.gif)
+
+
+Y en la vida real..
+
+![Imgur](https://i.imgur.com/sPfBTpf.gif)
