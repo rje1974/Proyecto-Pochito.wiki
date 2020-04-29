@@ -106,6 +106,20 @@ Chequemos los topicos que publica y que publica el topico heading
 
 ![](http://i.imgur.com/QsIo5nM.png)
 
+---
+header:
+  seq: 203
+  stamp:
+    secs: 1587419232
+    nsecs: 14471054
+  frame_id: gps
+quaternion:
+  x: -0.0
+  y: 0.0
+  z: 0.0941083133185
+  w: -0.995561964603
+
+
 Vemos que no publica nada.. Por esto tenemos que mover con el control al tractor.. para que enganche el heading o la direccion en la que esta mirando...
 
 ## roslaunch pochito pochito_nav.launch
@@ -145,7 +159,8 @@ abrimos el rqt
 
 Nos tira el siguiente error..
 
-    PluginManager._load_plugin() could not load plugin "GpsRtkPlugin": plugin not available
+```
+PluginManager._load_plugin() could not load plugin "GpsRtkPlugin": plugin not available
 
 y despues los siguientes..
 
@@ -156,7 +171,7 @@ y despues los siguientes..
     pci id for fd 14: 1002:15d8, driver (null)
     libGL error: failed to create dri screen
     libGL error: failed to load driver: radeonsi
-
+```
 
 
 Chequemos que topicos tenemos funcionando.
@@ -191,9 +206,30 @@ el rostopic list tira esto
 /rosout_agg
 /teleop/cmd_vel
 
+
 Misteriosamente igual que el anterior...
 
 
 ### Inciamo el GPS
 
     rosrun nmea_tcp_driver nmea_tcp_driver
+
+Linea de trabajo..
+
+### Envio de comandos
+
+Basado en:
+
+https://www.google.com/search?client=ubuntu&channel=fs&q=sen+command+to+ros&ie=utf-8&oe=utf-8
+http://wiki.ros.org/robotican/Tutorials/Command%20you%20robot%20with%20simple%20motion%20commands
+
+Controlamos el joystick
+
+roslaunch pochito joystick.launch
+
+Para adelante y a la derecha
+rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[0.3, 0.0, 0.0]' '[0.0, 0.0, -0.9]'
+
+
+Para adelante
+rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[3.0, 0.0, 0.0]' '[0.0, 0.0, 0.0]'
