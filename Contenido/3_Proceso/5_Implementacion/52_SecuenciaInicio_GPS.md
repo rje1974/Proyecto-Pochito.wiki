@@ -98,7 +98,7 @@ primero chequeamos que tengamos bien el script, principalemnte que este mos susc
 
 Despues ejecutamos
 
-    rosrun pochito gps_heading.py
+    $ rosrun pochito gps_heading.py
 
 ![](http://i.imgur.com/A4ZfehK.png)
 
@@ -233,3 +233,6 @@ rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[0.3, 0.0, 0.0]' '[0.0, 0.0,
 
 Para adelante
 rostopic pub /cmd_vel geometry_msgs/Twist -r 10 -- '[3.0, 0.0, 0.0]' '[0.0, 0.0, 0.0]'
+
+Re direccionado del tcp al gps.. parece que anda
+rosrun topic_tools relay /tcpfix /gps

@@ -151,3 +151,12 @@ rqt_graph pide las siguiente libreria de python
     pip install lz4
 
     pip install lz4
+
+
+## Tiempo
+La info la saque de aca.. https://vitux.com/how-to-install-ntp-server-and-client-on-ubuntu/
+La idea es que vamos a istalar un servidor de ntp y chronie. Porque..? Porque la rpi o las rpis en el sistema no tiene rtc y eso arma despelotes, encima ellas posiblemente no esten conectadas a la red asi que eso hace que todo sea mas complicado.
+
+entonces..
+
+    sudo apt install ntp sntp
