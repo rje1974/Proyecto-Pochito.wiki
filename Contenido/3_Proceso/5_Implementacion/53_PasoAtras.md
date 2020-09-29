@@ -1,4 +1,4 @@
-Como me re emperne y no lo puede hacer andar decuardo a mis espectativas.. Paso al tema siguiente..
+Como me re emperne y no lo puede hacer andar de acuerdo a mis expectativas.. Paso al tema siguiente..
 
 
 Para correr el simulador:
