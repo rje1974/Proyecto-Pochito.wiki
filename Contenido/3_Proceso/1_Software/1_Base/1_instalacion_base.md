@@ -104,21 +104,74 @@ No fue nada sencilla la instalación. La mayoría de la información y ajuste lo
 
 ### platformIO.
 
-Para subir un programa a la teensy desde la RPi usamos PlatformIO y lo instalamos así:
+Lo vamos a usar para flashear la teensy. Lo podemos hacer desde una laptop o desde la RPi; pero después si o si lo vamos a hacer desde la rpi pues de otra formar seria muy complicado. Por mi experiencia (7/11/2020) cada dos por tres me descajeta el control del potenciómetro de la dirección y tengo que volver a recalibrar. Ese proceso se hace flaseando nuevos parámetros a la teensy y es por esto que es inevitable tener la versión de la RPI, aunque la de la laptop se podría obviar. En el documento original, esto me había quedado mal redactado y debido a la continua necesidad de volver sobre mis errores me di cuenta que lo había documentado mal, principalmente por recostarme en el trabajo de Matt. Esos facilísimo siempre se pagan, así que esta parte es una guia sobre guía de rescate.
+
+A PlatformIO lo instalamos así:
 
     pip install -U platformio
 
 El archivo de configuracion esta en la RPi en el directorio
 
-    ~/firmware/platform.io
+    /home/ubuntu/firmware/platformio.ini
 
-Para subir el programa este necesita esta en:
+y acá podemos ver el que [Matt tiene en el video](https://www.youtube.com/watch?v=kuduS0S3wO0&list=PL1VB67GrqH6z1e1VLwqItZaQCz_Hu5Ccb&index=6)
 
-    ~/firmware/src/main.cpp
+![alt text][logo]
+
+[logo]: http://i.imgur.com/ZsqOdzP.png "Captura video Matt configuracion platformio.ini"
+
+Entonces..
+
+    $ cd /home/ubuntu/firmware/
+    $ sudo nano platformio.ini
+
+y pegamos esto..
+
+    [env:teensy31]
+    platform = teensy
+    board = teensy31
+    framework = arduino
+    upload_port = /dev/tractorbase
+
+y queda así..
+
+![Configuración platformio.ini](http://i.imgur.com/rIjIWnJ.png "Configuración platformio.ini")
+
+
+Para subir el programa main.cpp necesitamos que este en:
+
+    ~/firmware/src/
+
+
 
 y despues ejecutamos:
 
-    ~/firmware$ sudo platformio run --target upload
+    ~/firmware$ pio run --target upload
+
+pero me apareció este error
+
+![Error pio run](http://i.imgur.com/BHpFgoD.png "Error pio run")
+
+Despues de una busqueda en https://platformio.org/lib/search?query=header:ros.h llegue a esta solucion (creo)
+
+    $ pio lib install "frankjoshua/Rosserial Arduino Library@^0.7.9"
+
+![Solución error pio run 1](http://i.imgur.com/s6cV7NQ.png
+ "Solución error pio run 1")
+
+y nuevamente..
+
+
+     ~/firmware$ pio run --target upload
+
+y ahora si obtenemos este resultado....
+
+![Salida pio run --target upload 1](http://i.imgur.com/SfjvNX4.png "Salida pio run --target upload  1")
+
+![Salida pio run --target upload 2](http://i.imgur.com/ulqRWoy.png "Salida pio run --target upload 2")
+
+![Salida pio run --target upload 3](http://i.imgur.com/ndkWmBE.png "Salida pio run --target upload 3")
+
 
 ## zerotier
 
