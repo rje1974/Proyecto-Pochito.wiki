@@ -150,3 +150,5 @@ y ahora si obtenemos este resultado....
 ![Salida pio run --target upload 2](http://i.imgur.com/ulqRWoy.png "Salida pio run --target upload 2")
 
 ![Salida pio run --target upload 3](http://i.imgur.com/ndkWmBE.png "Salida pio run --target upload 3")
+
+Tambien use el trabajo de Al Jones https://docs.google.com/document/d/1POPZjOQ3dYgu_R2K8GN43gm_dJkSjhZGP-b0CjYPG9E/edit?usp=sharing
