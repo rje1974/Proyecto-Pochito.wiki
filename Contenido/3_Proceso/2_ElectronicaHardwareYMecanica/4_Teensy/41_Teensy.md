@@ -134,6 +134,12 @@ pero me apareció este error
 Despues de una busqueda en https://platformio.org/lib/search?query=header:ros.h llegue a esta solucion (creo)
 
     $ pio lib install "frankjoshua/Rosserial Arduino Library@^0.7.9"
+y esto  no estoy seguro
+
+http://i.imgur.com/nQa0Wcd.png
+
+pio lib install "openagriculturefoundation/rosserial_arduino"
+
 
 ![Solución error pio run 1](http://i.imgur.com/s6cV7NQ.png
  "Solución error pio run 1")
@@ -152,3 +158,9 @@ y ahora si obtenemos este resultado....
 ![Salida pio run --target upload 3](http://i.imgur.com/ndkWmBE.png "Salida pio run --target upload 3")
 
 Tambien use el trabajo de Al Jones https://docs.google.com/document/d/1POPZjOQ3dYgu_R2K8GN43gm_dJkSjhZGP-b0CjYPG9E/edit?usp=sharing
+
+
+
+Estas son los archivos de código que voy a usar para testear la teensy.
+
+https://drive.google.com/file/d/1EPrnRT3vahgVneoRXLqzgWBfLprlfJft/view?usp=sharing
