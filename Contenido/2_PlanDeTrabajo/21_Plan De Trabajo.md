@@ -16,6 +16,8 @@ Este plan de trabajo  del proyecto, involucra un detalle sencillo de las accione
 
 -   [x] Desarrollo del Prototipo. **(Finalizado)**
 
+-   [ ] Uso simulador. **(En Proceso)**
+
 -   [ ] Caso de uso del prototipo. **(En Proceso)**
 
 -   [ ] Finalización. **(En Proceso)**
