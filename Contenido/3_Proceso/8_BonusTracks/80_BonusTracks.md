@@ -67,3 +67,20 @@ y cargamos la llamada al servicio en el comienzo..
 finalmente le clavamos un reboot y vemos si arranca..
 
 ![funcionando](http://i.imgur.com/njMWpqS.png)
+
+
+### Chequear que funciona en un cliente ntrip...
+
+Bajamos a nuestro telefono  [lefebure](https://play.google.com/store/apps/details?id=com.lefebure.ntripclient&hl=es&gl=US) como cliente ntrip..
+
+![app](http://i.imgur.com/GrPejrm.png)
+
+
+luego presionamos en el icono de servidor y cargamos nuestra configuracion.. Tenemos que poner la clave...
+
+
+![Configuración](http://i.imgur.com/beO9sCA.png)
+
+y ahí esta funcionando
+
+![funcionando](http://i.imgur.com/RPTzEDM.png)
