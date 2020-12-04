@@ -17,7 +17,7 @@ Instalamos rtklib
 ![ejecuntando](http://i.imgur.com/zW8wk2P.png)
 
 
-Desde [aqui](http://ntrip.use-snip.com:2101/SNIP::STATUS) podemos ver el status de todos los nodos y chequear si esta el nuestro funcionando y desde [aquí](http://rtk2go.com:2101/SNIP::MOUNTPT?NAME=trenquelauquen) tenemos el punto de montaje en rtk2go del nodo trenquelauquen
+Desde [aqui](http://ntrip.use-snip.com:2101/SNIP::STATUS) podemos ver el status de todos los nodos y chequear si esta el nuestro funcionando y desde [aquí](http://rtk2go.com:2101/SNIP::MOUNTPT?NAME=trenquelauquen) tenemos el punto de montaje en rtk2go del nodo trenquelauquen. También [aquí](http://monitor.use-snip.com/map) podemos ver el mundo mundial.
 
 ### Automatizar el script
 Parte de la data la saque de [acá](https://askubuntu.com/questions/919054/how-do-i-run-a-single-command-at-startup-using-systemd) y lo hice así..

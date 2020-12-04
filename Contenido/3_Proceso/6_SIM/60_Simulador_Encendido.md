@@ -12,3 +12,5 @@ Lo que hacemos es [subir la imagen](https://www.returngis.net/2019/02/publicar-t
     $ docker push rje1974/proyecto_pochito:tractor
 
 y listo..
+
+https://rosagriculture.slack.com/archives/CBQDL2GFP/p1605917646084700
