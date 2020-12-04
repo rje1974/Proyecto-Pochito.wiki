@@ -30,10 +30,21 @@ y vamos a buscar nuestra posicion de gps falsa..
 
 Ese valor inicial es el de mi casa. Lo cargue desde el archivo
 
-    sudo nano /root/tractor_ws/src/ros_lawn_tractor/lawn_tractor_sim/scripts/odom_to_lla.py
+    nano /root/tractor_ws/src/ros_lawn_tractor/lawn_tractor_sim/scripts/odom_to_lla.py
+
+
 
 ![Image](http://i.imgur.com/bEfPsC7.png)
 
-La orientacion del tractor es la siguiente..
+La orientación del tractor es [esta](https://goo.gl/maps/XzWZTHsk2JTm6S7r8)..
+
+![image](http://i.imgur.com/0pxlARC.png)
+
+olat = -35.885455
+olon = -62.708406
+
+## orientación simulador
+
+Dentro de la simulación esta ubicado el tractor de la siguiente forma..
 
 ![Image](http://i.imgur.com/vYrIQwt.png)
