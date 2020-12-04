@@ -21,6 +21,9 @@ configuramos un servidor tcp para que la estacion base exporte los datos
 
 en este punto esta terminada la parte de la estacion. Algunas otras marcas poseen herramientas que exportan directamente, la swiftnav por ahora no y es por esto que necesitamos otro paso mas para publicar en la web de rtk2go.
 
+### Armado de cuenta
+La cuenta no la explico porque es sencilla, si esta bueno ver las recomendaciones que da para que no te baneen el ip y para los nombre..
+
 ### script
 
 Armamos una cuenta de rtk2go
@@ -42,10 +45,8 @@ Instalamos rtklib
 
 Desde [aqui](http://ntrip.use-snip.com:2101/SNIP::STATUS) podemos ver el status de todos los nodos y chequear si esta el nuestro funcionando y desde [aquí](http://rtk2go.com:2101/SNIP::MOUNTPT?NAME=trenquelauquen) tenemos el punto de montaje en rtk2go del nodo trenquelauquen. También [aquí](http://monitor.use-snip.com/map) podemos ver el mundo mundial.
 
-### Armado de cuenta
-La cuenta no la explico porque es sencilla, si esta bueno ver las recomendaciones que da para que no te baneen el ip y para los nombre..
 
-### Automatizar el script
+#### Automatizar el script
 Parte de la data la saque de [acá](https://askubuntu.com/questions/919054/how-do-i-run-a-single-command-at-startup-using-systemd) y lo hice así..
 
     cd /etc/systemd/system/
