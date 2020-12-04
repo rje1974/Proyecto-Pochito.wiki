@@ -1,4 +1,27 @@
-rtk2go
+
+Básicamente lo que vamos a hacer es configurar la piksy para que mediante un servidor tcp exponga la información en formato RTCMv3, armar una cuenta en rtk2go y hacer script que revolee ese dato a esa cuenta.
+
+### Configuracion Piksy
+
+Abrimos la consola de swiftnav..
+
+![Image](http://i.imgur.com/ilTCMkL.png)
+
+en nuestro caso esta configurada para acceso por tcp ip
+
+![image](http://i.imgur.com/GyjArBS.png)
+
+y entramos a la interfase de la antena de corrección...
+
+![image](http://i.imgur.com/7hdtVP4.png)
+
+configuramos un servidor tcp para que la estacion base exporte los datos
+
+![image](http://i.imgur.com/DQoxJym.png)
+
+en este punto esta terminada la parte de la estacion. Algunas otras marcas poseen herramientas que exportan directamente, la swiftnav por ahora no y es por esto que necesitamos otro paso mas para publicar en la web de rtk2go.
+
+### script
 
 Armamos una cuenta de rtk2go
 
@@ -18,6 +41,9 @@ Instalamos rtklib
 
 
 Desde [aqui](http://ntrip.use-snip.com:2101/SNIP::STATUS) podemos ver el status de todos los nodos y chequear si esta el nuestro funcionando y desde [aquí](http://rtk2go.com:2101/SNIP::MOUNTPT?NAME=trenquelauquen) tenemos el punto de montaje en rtk2go del nodo trenquelauquen. También [aquí](http://monitor.use-snip.com/map) podemos ver el mundo mundial.
+
+### Armado de cuenta
+La cuenta no la explico porque es sencilla, si esta bueno ver las recomendaciones que da para que no te baneen el ip y para los nombre..
 
 ### Automatizar el script
 Parte de la data la saque de [acá](https://askubuntu.com/questions/919054/how-do-i-run-a-single-command-at-startup-using-systemd) y lo hice así..
