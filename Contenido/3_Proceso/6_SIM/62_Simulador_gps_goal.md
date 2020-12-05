@@ -64,4 +64,7 @@ y una vez que fuimos, tenemos que volver. Entonces en la tercera terminal ejecut
 y así quedó...
 
 
-![image](https://imgur.com/a/Jlj6wsj)
+![image](https://media.giphy.com/media/yJsnOLRuhRTNc4kDaB/giphy.gif)
+
+
+![image](https://media.giphy.com/media/FU3Ls2S9vo91jWKYLc/giphy.gif)
