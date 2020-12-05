@@ -42,15 +42,26 @@ Ahora que tenemos todos los datos vamos a ejecutar.. Abrimos terminator porque v
 
     $ roslaunch gps_goal gps_goal.launch
 
+![image](http://i.imgur.com/Kd4hppc.png)
 
 En la segunda.
 
     $ rostopic pub /local_xy_origin geometry_msgs/PoseStamped '{ header: { frame_id: "/map" }, pose: { position: { x: -62.7084063, y: -35.885455 } } }' -1
 
+![image](http://i.imgur.com/9xQWK1K.png)
+
 y en la tercera...
 
     $ rostopic pub /gps_goal_fix sensor_msgs/NavSatFix "{latitude: -35.885442, longitude: -62.707933}" -1
 
+![image](http://i.imgur.com/zbbrRjj.png)
+
+
 y una vez que fuimos, tenemos que volver. Entonces en la tercera terminal ejecutamos..
 
     $ rostopic pub /gps_goal_fix sensor_msgs/NavSatFix "{latitude: -35.885455, longitude: -62.7084063}" -1
+
+y así quedó...
+
+
+![image](https://imgur.com/a/Jlj6wsj)
