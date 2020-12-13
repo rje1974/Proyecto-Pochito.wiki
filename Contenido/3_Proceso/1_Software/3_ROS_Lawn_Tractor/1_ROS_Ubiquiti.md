@@ -146,4 +146,13 @@ This will coax roslaunch into executing the kickstart script with the real node 
 The --wait parameter ensures that the service is actually available, and the ampersand at the end of the rosservice line runs the call in the background, so the node launch will not be delayed.
 
 
-No esta terminado porque tambien istale un servidor NTP para resolver el tema del "tiempo" en la RPI.
+### Tiempo
+En todo el tiempo es un problema mayor. En dos maquinas que deberían controlarse y mantener cierta cronicidad, esto aumenta lo problemas. Influye en la solución también que hay escenarios de implementación en los cuales la conexión a la INTERNE no va a estar siempre presente y por lo tanto una solución solida involucra que o instalemos un servidor ntp dentro de la red que va a correr nuestro sistema o que resolvamos con un rtc o que usemos chrony.. Yo use esta ultima opción.. Lamentablemente no documente bien cuando lo hice y queda pendiente para cuando revise toda la documentación resolver esto de una forma prolija.. Aquí hay algo de la info..
+
+https://pimylifeup.com/using-ntp-on-linux-with-chrony/
+
+https://www.raspberrypi.org/forums/viewtopic.php?t=69582
+
+https://www.linuxtechi.com/sync-time-in-linux-server-using-chrony/
+
+https://opensource.com/article/18/12/manage-ntp-chrony
