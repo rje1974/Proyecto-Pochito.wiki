@@ -2,19 +2,15 @@ Esta es un lista de los materiales y herramientas fisicas que hacen falta para l
 
 -   [x] Dos seres humanos. ![Dos seres humanos.](<>)
 -   [x] Tractor Corta Cesped Poulan Pro Motor B&s 19.5hp 46
-    [Aquí](https://vehiculo.mercadolibre.com.ar/MLA-791684400-tractor-corta-cesped-poulan-pro-motor-bs-195hp-46-ultimos-_JM)
-    ![Tractor](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Tractor1.jpg)
+    ![Tractor](/99_Media/images/assets/Products/Tractor1.jpg)
+-   [x] Dirección Cremallera Toyota Etios. ![Dirección](/99_Media/images/assets/Products/Direccion1.jpg)
+-   [x] Placa Cytron. ![Cytron](/99_Media/images/assets/Products/3.jpeg)
+-   [x] Corta corriente. ![Corta corriente](/99_Media/images/assets/Products/1a.jpeg)
+-   [x] Fusiblera. ![Fusiblera](/99_Media/images/assets/Products/2.jpg)
 
--   [x] Dirección Cremallera Toyota Etios. ![Dirección](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/Direccion1.jpg)
+-   [x] Brazo Actuador. ![Algo](/99_Media/images/assets/Products/4.jpg)
 
--   [x] Placa Cytron. ![Cytron](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/3.jpeg)
--   [x] Corta corriente. ![Corta corriente](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/1a.jpeg)
-
--   [x] Fusiblera. ![Fusiblera](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/2.jpg)
-
--   [x] Brazo Actuador. ![Algo](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/4.jpg)
-
--   [x] Sensor Velocidad. ![Sensor](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/5.jpeg)
+-   [x] Sensor Velocidad. ![Sensor](/99_Media/images/assets/Products/5.jpeg)
 
 -   [x] StepDown 1. ![StepDown](https://raw.githubusercontent.com/rje1974/Proyecto-Pochito/master/site/Imagenes_Wiki/Compras/Productos/6a.jpeg)
 
